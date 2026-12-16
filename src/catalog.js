@@ -1,4 +1,7 @@
 export const assets = {
+  "mobileBanner": "32f383649b6a2d44.png",
+  "menu": "f4bb2f48b77e1aa0.svg",
+  "mobileLogoMark": "35b7239aa11d24bb.png",
   "imgGroup17": "0cd76e46238b458b.svg",
   "imgImage15": "eb869cf01297431d.png",
   "imgNiceGadgets": "64954d465d924a13.svg",
