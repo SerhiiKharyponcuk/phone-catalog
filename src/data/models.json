@@ -1,0 +1,305 @@
+{
+  "apple-iphone-14-pro": {
+    "resolution": "2556x1179",
+    "processor": "Apple A16 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital 5x, Optical 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ]
+  },
+  "apple-iphone-14-plus": {
+    "resolution": "2778x1284",
+    "processor": "Apple A15 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital 5x, Optical 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ]
+  },
+  "apple-iphone-11-pro-max": {
+    "resolution": "2688х1242",
+    "processor": "Apple A13 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital, 10x / Optical, 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-11": {
+    "resolution": "1792x828",
+    "processor": "Apple A13 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital, 5x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-7": {
+    "resolution": "1334x750",
+    "processor": "Apple A10",
+    "camera": "12 Mp + 7 Mp",
+    "zoom": "Digital, 5x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-7-plus": {
+    "resolution": "1920x1080",
+    "processor": "Apple A10",
+    "camera": "12 Mp + 7 Mp",
+    "zoom": "Digital, 10x / Optical, 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-8": {
+    "resolution": "1334x750",
+    "processor": "Apple A11 Bionic",
+    "camera": "12 Mp + 7 Mp",
+    "zoom": "Digital, 5x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-11-pro": {
+    "resolution": "2436х1125",
+    "processor": "Apple A13 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital, 10x / Optical, 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-xr": {
+    "resolution": "1792х828",
+    "processor": "Apple A12 Bionic",
+    "camera": "12 Mp + 7 MP",
+    "zoom": "Digital, 5x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-xs": {
+    "resolution": "2436х1125",
+    "processor": "Apple A12 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital, 10x / Optical, 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-xs-max": {
+    "resolution": "2688х1242",
+    "processor": "Apple A12 Bionic",
+    "camera": "12 Mp + 12 Mp + 7MP",
+    "zoom": "Digital, 10x / Optical, 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-14": {
+    "resolution": "2532x1170",
+    "processor": "Apple A15 Bionic",
+    "camera": "12 Mp + 12 Mp + 12MP",
+    "zoom": "Digital 5x, Optical 2x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ]
+  },
+  "apple-iphone-12": {
+    "resolution": "2532x1170",
+    "processor": "Apple A14 Bionic",
+    "camera": "12 Mp + 12 Mp",
+    "zoom": "Optical, 2x; Digital, 5x",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE"
+    ]
+  },
+  "apple-iphone-13-mini": {
+    "resolution": "2532x1170",
+    "processor": "Apple A15 Bionic",
+    "camera": "12 Mp + 12 Mp",
+    "zoom": "Optical, 2x; Digital, 5x",
+    "cell": [
+      "GSM",
+      "CDMA",
+      "HSPA",
+      "EVDO",
+      "LTE",
+      "5G"
+    ]
+  },
+  "apple-iphone-13-pro-max": {
+    "resolution": "2778x1284",
+    "processor": "Apple A15 Bionic",
+    "camera": "12 Mp + 12 Mp + 12 Mp",
+    "zoom": "Optical, 3x; Digital, up to 15x",
+    "cell": [
+      "GSM",
+      "CDMA",
+      "HSPA",
+      "EVDO",
+      "LTE",
+      "5G"
+    ]
+  },
+  "apple-watch-series-3": {
+    "resolution": "272x340",
+    "processor": "Apple S3",
+    "cell": [
+      "Wi-Fi",
+      "Bluetooth",
+      "LTE"
+    ]
+  },
+  "apple-watch-series-6": {
+    "resolution": "324x394",
+    "processor": "Apple S6",
+    "cell": [
+      "Wi-Fi",
+      "Bluetooth",
+      "LTE"
+    ]
+  },
+  "apple-watch-series-5": {
+    "resolution": "324x394",
+    "processor": "Apple S5",
+    "cell": [
+      "Wi-Fi",
+      "Bluetooth",
+      "LTE"
+    ]
+  },
+  "apple-watch-series-4": {
+    "resolution": "324x394",
+    "processor": "Apple S4",
+    "cell": [
+      "Wi-Fi",
+      "Bluetooth",
+      "LTE"
+    ]
+  },
+  "apple-watch-se": {
+    "resolution": "324x394",
+    "processor": "Apple S5",
+    "cell": [
+      "Wi-Fi",
+      "Bluetooth",
+      "LTE"
+    ]
+  },
+  "apple-ipad-pro-11-2021": {
+    "resolution": "2388x1668",
+    "processor": "Apple M1",
+    "camera": "12MP + 12MP",
+    "zoom": "Digital zoom up to 5x",
+    "cell": [
+      "Not applicable"
+    ]
+  },
+  "apple-ipad-air-4th-gen": {
+    "resolution": "2360x1640",
+    "processor": "Apple A14 Bionic",
+    "camera": "12MP",
+    "zoom": "Digital zoom up to 5x",
+    "cell": [
+      "Not applicable"
+    ]
+  },
+  "apple-ipad-mini-6th-gen": {
+    "resolution": "2266x1488",
+    "processor": "Apple A15 Bionic",
+    "camera": "12MP",
+    "zoom": "Digital zoom up to 5x",
+    "cell": [
+      "Not applicable"
+    ]
+  },
+  "apple-ipad-10-2-2020": {
+    "resolution": "2160x1620",
+    "processor": "Apple A12 Bionic",
+    "camera": "8MP",
+    "zoom": "Digital zoom up to 5x",
+    "cell": [
+      "Not applicable"
+    ]
+  },
+  "apple-ipad-mini-5th-gen": {
+    "resolution": "2048x1536",
+    "processor": "Apple A12 Bionic",
+    "camera": "8MP",
+    "zoom": "Digital zoom up to 5x",
+    "cell": [
+      "Not applicable"
+    ]
+  }
+}

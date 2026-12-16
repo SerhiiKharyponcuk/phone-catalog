@@ -1,134 +1,167 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { products, categories } from './catalog';
+import HomePage from './HomePage';
+import { Header, Footer } from './Layout';
+import CatalogPage, { Breadcrumbs, CatalogGrid } from './CatalogPage';
+import ProductPage from './ProductPage';
 import ProductCard from './ProductCard';
-import { asset, products } from './catalog';
+import CartPage, { EmptyState } from './CartPage';
+import './shop.css';
 
-const categories = [
-  { id: 'phones', label: 'Mobile phones', count: 95, image: 'imgImage5', color: '#6d6474' },
-  { id: 'tablets', label: 'Tablets', count: 24, image: 'imgImage14', color: '#8d8d92' },
-  { id: 'accessories', label: 'Accessories', count: 100, image: 'imgImage13', color: '#973d5f' },
-];
-
-function Logo() {
-  return <a className="logo" href="#home" aria-label="Nice Gadgets home">
-    <img src={asset('imgNiceGadgets')} alt="Nice Gadgets" />
-    <picture>
-      <source media="(max-width: 639px)" srcSet={asset('mobileLogoMark')} />
-      <img src={asset('imgImage15')} width="12" height="17" alt="" />
-    </picture>
-  </a>;
+function useRoute() {
+  // Усе після # читає React. Після оновлення сторінки GitHub Pages знову відкриє index.html.
+  const [hash, setHash] = useState(window.location.hash);
+  useEffect(() => {
+    function navigate() {
+      setHash(window.location.hash);
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', navigate);
+    return () => window.removeEventListener('hashchange', navigate);
+  }, []);
+  const [path, query] = hash.replace(/^#\/?/, '').split('?');
+  const [page, id] = path.split('/');
+  return { page, id, query };
 }
 
-function Arrow({ direction, disabled, onClick }) {
-  const left = direction === 'left';
-  return <button className="arrow" type="button" disabled={disabled} onClick={onClick}
-    aria-label={left ? 'Previous' : 'Next'}>
-    <img src={asset(left ? 'imgIconsChevronArrowLeft' : 'imgIconsChevronArrowRight')} alt="" />
-  </button>;
-}
+// Базова версія тримає стан у спільному батьківському компоненті.
+// На уроці в src/lesson перенесемо ці рішення в reducer і Context.
+export function useDemoShop() {
+  const [favorites, setFavorites] = useState([]);
+  const [cart, setCart] = useState({});
 
-function ProductSection({ title, id, children }) {
-  const row = useRef(null);
-  const [offset, setOffset] = useState(0);
-  function move(direction) {
-    const list = row.current;
-    const step = list.children[1].offsetLeft - list.children[0].offsetLeft;
-    list.scrollBy({ left: direction * step, behavior: 'smooth' });
+  function toggleFavorite(id) {
+    // React передає останню версію масиву. Повертаємо новий масив для кожної зміни.
+    setFavorites((previous) =>
+      previous.includes(id) ? previous.filter((item) => item !== id) : [...previous, id],
+    );
   }
-  return <section className="section" id={id}>
-    <div className="section-heading">
-      <h2>{title}</h2>
-      <div className="arrows">
-        <Arrow direction="left" disabled={offset <= 0} onClick={() => move(-1)} />
-        <Arrow direction="right" onClick={() => move(1)} />
-      </div>
-    </div>
-    <div className="product-grid" ref={row} onScroll={(event) => setOffset(event.currentTarget.scrollLeft)}>
-      {children}
-    </div>
-  </section>;
+
+  function changeQuantity(id, quantity) {
+    setCart((previous) => {
+      const next = { ...previous };
+      if (quantity > 0) next[id] = quantity;
+      else delete next[id];
+      return next;
+    });
+  }
+
+  return { favorites, cart, toggleFavorite, changeQuantity, clearCart: () => setCart({}) };
 }
 
 export default function App() {
-  const [favorites, setFavorites] = useState([]);
-  const [bag, setBag] = useState([]);
-  const [panel, setPanel] = useState(null);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const shop = useDemoShop();
+  return <Storefront {...shop} />;
+}
 
-  function toggle(setItems, id) {
-    setItems((items) => items.includes(id) ? items.filter((item) => item !== id) : [...items, id]);
+// Цю саму вітрину підключаємо до вашого Context у режимі уроку.
+export function Storefront({ favorites, cart, toggleFavorite, changeQuantity, clearCart }) {
+  const { page, id, query } = useRoute();
+
+  // У картці та на сторінці товару кнопки відображають один і той самий стан.
+  function actionsFor(product) {
+    const { id } = product;
+    return {
+      favorite: favorites.includes(id),
+      inBag: Boolean(cart[id]),
+      onFavorite: () => toggleFavorite(id),
+      onBag: () => changeQuantity(id, cart[id] ? 0 : 1),
+    };
   }
 
-  function renderProducts(title, items, id) {
-    return <ProductSection title={title} id={id}>
-        {items.map((product) => <ProductCard key={product.id} product={product}
-          favorite={favorites.includes(product.id)} inBag={bag.includes(product.id)}
-          onFavorite={() => toggle(setFavorites, product.id)} onBag={() => toggle(setBag, product.id)} />)}
-    </ProductSection>;
+  function renderCard(product) {
+    return <ProductCard key={product.id} product={product} {...actionsFor(product)} />;
   }
 
-  return <>
-    <header id="home" className={menuOpen ? 'header menu-open' : 'header'}>
-      <Logo />
-      <nav aria-label="Main navigation">
-        <a href="#home" aria-current="page">Home</a>
-        {categories.map(({ id }) => <a key={id} href={'#' + id}>{id}</a>)}
-      </nav>
-      <div className="header-actions">
-        <button aria-pressed={panel === 'favorites'} onClick={() => setPanel(panel === 'favorites' ? null : 'favorites')} aria-label="Favorites">
-          <img src={asset('imgIconsFavouritesHeartLike')} alt="" />{favorites.length || ''}
-        </button>
-        <button aria-pressed={panel === 'bag'} onClick={() => setPanel(panel === 'bag' ? null : 'bag')} aria-label="Shopping bag">
-          <img src={asset('imgGroup17')} alt="" />{bag.length || ''}
-        </button>
-      </div>
-      <button className="menu-toggle" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
-        <img src={asset('menu')} alt="" />
-      </button>
-    </header>
-    <main className="container">
-      {panel && <section className="selection" aria-label={panel === 'bag' ? 'Shopping bag' : 'Favorites'}>
-        <h2>{panel === 'bag' ? 'Shopping bag' : 'Favorites'}</h2>
-        {(panel === 'bag' ? bag : favorites).length ? <ul>
-          {products.filter(({ id }) => (panel === 'bag' ? bag : favorites).includes(id)).map(({ id, name }) => <li key={id}>{name}</li>)}
-        </ul> : <p>No items yet.</p>}
-      </section>}
-      <h1>Welcome to Nice Gadgets store!</h1>
-      <div className="hero">
-        <Arrow direction="left" disabled />
-        <a className="banner" href="#new-models" aria-label="Shop the iPhone 14 Pro">
-          <picture>
-            <source media="(max-width: 639px)" srcSet={asset('mobileBanner')} />
-            <img src={asset('imgBanner')} alt="Now available in our store. iPhone 14 Pro." />
-          </picture>
-        </a>
-        <Arrow direction="right" disabled />
-        <div className="banner-dots" aria-hidden="true">
-          {['imgGroup18', 'imgGroup19', 'imgGroup20'].map((dot) => <img key={dot} src={asset(dot)} alt="" />)}
-        </div>
-      </div>
-      {renderProducts('Brand new models', products.slice(0, 4), 'new-models')}
-      <section className="section">
-        <h2>Shop by category</h2>
-        <div className="categories">
-          {categories.map(({ id, image, label, count, color }) => <article id={id} key={id}>
-            <div className={'category-photo ' + id} style={{ backgroundColor: color }}>
-              <img src={asset(image)} alt="" />
-            </div>
-            <h3>{label}</h3>
-            <p>{count} models</p>
-          </article>)}
-        </div>
-      </section>
-      {renderProducts('Hot prices', products.slice(4), 'hot-prices')}
-    </main>
-    <footer><div className="container footer">
-      <Logo />
-      <div className="footer-links">
-        <a href="https://github.com/SerhiiKharyponcuk/phone-catalog">Github</a>
-        <span>Contacts</span>
-        <span>Rights</span>
-      </div>
-      <a href="#home">Back to top <img src={asset('imgIconsChevronArrowRight')} alt="" /></a>
-    </div></footer>
-  </>;
+  const count = Object.values(cart).reduce((sum, quantity) => sum + quantity, 0);
+  const category = categories.find((item) => item.id === page);
+  const selected = products.find((item) => item.id === id && item.category === page);
+
+  function renderPage() {
+    if (!page) return <HomePage renderCard={renderCard} />;
+    if (selected) {
+      return (
+        <ProductPage
+          key={selected.id}
+          product={selected}
+          products={products}
+          renderCard={renderCard}
+          {...actionsFor(selected)}
+        />
+      );
+    }
+    if (category && !id) {
+      const matches = products.filter((product) => product.category === page);
+      return (
+        <CatalogPage
+          key={page}
+          category={page}
+          products={matches}
+          renderCard={renderCard}
+          query={query}
+        />
+      );
+    }
+    if (page === 'favourites') {
+      const saved = products.filter((product) => favorites.includes(product.id));
+      return (
+        <main className="container catalog-page">
+          <Breadcrumbs label="Favourites" />
+          <h1>Favourites</h1>
+          <p className="catalog-page__count">
+            {saved.length} {saved.length === 1 ? 'item' : 'items'}
+          </p>
+          {saved.length ? (
+            <CatalogGrid>{saved.map(renderCard)}</CatalogGrid>
+          ) : (
+            <EmptyState>Tap the heart on a product to save it here.</EmptyState>
+          )}
+        </main>
+      );
+    }
+    if (page === 'cart') {
+      const items = Object.entries(cart).map(([id, quantity]) => ({
+        product: products.find((product) => product.id === id),
+        quantity,
+      }));
+      return <CartPage items={items} count={count} onChange={changeQuantity} onClear={clearCart} />;
+    }
+    if (page === 'rights') {
+      return (
+        <main className="container catalog-page">
+          <Breadcrumbs label="Rights" />
+          <h1>Rights</h1>
+          <p>
+            Nice Gadgets is a React learning project. Prices and specifications are for practice.
+          </p>
+          <p>
+            Product data, photos and Mont fonts come from the{' '}
+            <a className="credit" href="https://github.com/mate-academy/react_phone-catalog">
+              Mate Academy catalog
+            </a>
+            .
+          </p>
+        </main>
+      );
+    }
+    return (
+      <main className="container catalog-page">
+        <h1>Page not found</h1>
+        <a href="#/">Back to home</a>
+      </main>
+    );
+  }
+
+  return (
+    <>
+      <Header
+        key={'header-' + page}
+        page={page}
+        favoriteCount={favorites.length}
+        itemCount={count}
+      />
+      {renderPage()}
+      <Footer />
+    </>
+  );
 }

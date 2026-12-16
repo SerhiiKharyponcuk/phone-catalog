@@ -1,0 +1,195 @@
+.lesson {
+  width: min(1120px, 100% - 2 * var(--gutter));
+  margin: 0 auto;
+  padding-bottom: 48px;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #f1f2f9;
+}
+.lesson-bar,
+.lesson-controls,
+.lesson-task nav,
+.sandbox-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.lesson-bar {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.lesson-bar span {
+  color: #b7bacd;
+}
+.lesson-bar a:last-child {
+  margin-left: auto;
+}
+.lesson h1 {
+  margin-block: 48px 36px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.1;
+}
+.lesson-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 40%);
+  align-items: start;
+  gap: 8%;
+}
+.lesson-task nav {
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.lesson-task nav button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #454962;
+}
+.lesson-task nav button[aria-current] {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.lesson h2 {
+  font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+.lesson h3 {
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+.lesson p {
+  color: #c9cadd;
+}
+.lesson .file-location,
+.lesson summary,
+.preview-store {
+  color: #be9eff;
+}
+.lesson .file-location {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 22px;
+  overflow-wrap: anywhere;
+}
+.lesson pre {
+  padding: 18px;
+  color: #e4dbff;
+  background: #0a0c17;
+  border-left: 2px solid var(--accent);
+  font-size: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.lesson details {
+  margin: 20px 0 28px;
+}
+.lesson summary {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+.lesson-controls {
+  margin-top: 24px;
+  gap: 24px;
+}
+.lesson-controls .primary {
+  flex: none;
+  padding: 10px 24px;
+}
+.lesson [role='status'] {
+  color: #cbb5ff;
+  margin-top: 12px;
+}
+.sandbox {
+  padding: 26px;
+  background: var(--surface);
+  min-width: 0;
+}
+.sandbox-bar {
+  justify-content: space-between;
+  font-size: 14px;
+}
+.sandbox-bar > button {
+  color: #cbb5ff;
+}
+.mode-toggle {
+  display: flex;
+  padding: 3px;
+  background: var(--background);
+}
+.mode-toggle button {
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+.mode-toggle button[aria-pressed='true'] {
+  background: var(--control);
+}
+.mode-tip {
+  font-size: 13px;
+  margin-top: 12px;
+}
+.sample {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-block: 24px;
+  font-family: Mont, sans-serif;
+}
+.sample img {
+  width: 32%;
+  height: 134px;
+  object-fit: contain;
+}
+.sample strong {
+  font-size: 22px;
+}
+.sandbox .card-actions {
+  font:
+    600 14px Mont,
+    sans-serif;
+  margin-bottom: 20px;
+}
+.sandbox > h3 {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 20px;
+}
+.sandbox pre {
+  font-size: 13px;
+}
+.return-lesson {
+  font-family: system-ui, sans-serif;
+  padding: 10px;
+  background: #40227e;
+}
+.lesson button:hover,
+.lesson a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+@media (max-width: 800px) {
+  .lesson-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .lesson-bar span {
+    display: none;
+  }
+  .lesson h1 {
+    margin-block: 32px 24px;
+  }
+  .sandbox {
+    padding: 16px;
+  }
+  .sandbox-bar {
+    gap: 8px;
+  }
+  .lesson-task nav button {
+    width: 36px;
+    height: 36px;
+  }
+  .lesson-controls .primary {
+    padding-inline: 14px;
+  }
+}

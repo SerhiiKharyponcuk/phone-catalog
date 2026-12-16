@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "lesson": "vite --open /lesson.html",
     "build": "vite build",
     "preview": "vite preview"
   },

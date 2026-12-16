@@ -1,0 +1,3913 @@
+[
+  {
+    "id": "apple-iphone-14-pro-128gb-silver",
+    "number": 201,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 128GB Silver (MQ023)",
+    "color": "silver",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 999,
+    "fullPrice": 999,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "imgImage3"
+    ],
+    "frame": "1525"
+  },
+  {
+    "id": "apple-iphone-14-pro-128gb-deeppurple",
+    "number": 202,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 128GB Deep Purple (MQ0G3)",
+    "color": "deeppurple",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 999,
+    "fullPrice": 999,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "imgImage5"
+    ],
+    "frame": "1527"
+  },
+  {
+    "id": "apple-iphone-14-pro-128gb-gold",
+    "number": 191,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 128GB Gold (MQ083)",
+    "color": "gold",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 999,
+    "fullPrice": 999,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "imgImage4",
+      "img/phones/apple-iphone-14-pro/gold/00.webp",
+      "img/phones/apple-iphone-14-pro/gold/01.webp",
+      "img/phones/apple-iphone-14-pro/gold/02.webp",
+      "img/phones/apple-iphone-14-pro/gold/03.webp",
+      "img/phones/apple-iphone-14-pro/gold/04.webp"
+    ],
+    "frame": "1526"
+  },
+  {
+    "id": "apple-iphone-14-plus-128gb-red",
+    "number": 204,
+    "model": "apple-iphone-14-plus",
+    "category": "phones",
+    "name": "Apple iPhone 14 Plus 128GB PRODUCT Red (MQ513)",
+    "color": "red",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 859,
+    "fullPrice": 859,
+    "screen": "6.7” OLED",
+    "ram": "6GB",
+    "images": [
+      "imgImage6"
+    ],
+    "frame": "1528"
+  },
+  {
+    "id": "apple-iphone-11-pro-max-512gb-midnightgreen",
+    "number": 59,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 512GB Midnight Green (iMT9G2FS/A)",
+    "color": "midnightgreen",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 849,
+    "fullPrice": 1199,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "imgImage9",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/02.webp"
+    ],
+    "frame": "1534"
+  },
+  {
+    "id": "apple-iphone-11-pro-max-64gb-gold",
+    "number": 57,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 64GB Gold (iMT9G2FS/A)",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 799,
+    "fullPrice": 999,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "imgImage11",
+      "img/phones/apple-iphone-11-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/02.webp"
+    ],
+    "frame": "1536"
+  },
+  {
+    "id": "apple-iphone-11-256gb-purple",
+    "number": 62,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB Purple (iMT9G2FS/A)",
+    "color": "purple",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 729,
+    "fullPrice": 859,
+    "screen": "6.2” IPS",
+    "ram": "4GB",
+    "images": [
+      "imgImage10",
+      "img/phones/apple-iphone-11/purple/00.webp",
+      "img/phones/apple-iphone-11/purple/01.webp",
+      "img/phones/apple-iphone-11/purple/02.webp",
+      "img/phones/apple-iphone-11/purple/03.webp",
+      "img/phones/apple-iphone-11/purple/04.webp"
+    ],
+    "frame": "1535"
+  },
+  {
+    "id": "apple-iphone-11-128gb-red",
+    "number": 67,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB (Product) Red (iMT9G2FS/A)",
+    "color": "red",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 699,
+    "fullPrice": 899,
+    "screen": "6.2” IPS",
+    "ram": "4GB",
+    "images": [
+      "imgImage7",
+      "img/phones/apple-iphone-11/red/00.webp",
+      "img/phones/apple-iphone-11/red/01.webp",
+      "img/phones/apple-iphone-11/red/02.webp",
+      "img/phones/apple-iphone-11/red/03.webp",
+      "img/phones/apple-iphone-11/red/04.webp"
+    ],
+    "frame": "1533"
+  },
+  {
+    "id": "apple-iphone-7-32gb-black",
+    "number": 1,
+    "model": "apple-iphone-7",
+    "category": "phones",
+    "name": "Apple iPhone 7 32GB Black",
+    "color": "black",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 375,
+    "fullPrice": 400,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-7/black/00.webp",
+      "img/phones/apple-iphone-7/black/01.webp",
+      "img/phones/apple-iphone-7/black/02.webp",
+      "img/phones/apple-iphone-7/black/03.webp",
+      "img/phones/apple-iphone-7/black/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-plus-32gb-black",
+    "number": 2,
+    "model": "apple-iphone-7-plus",
+    "category": "phones",
+    "name": "Apple iPhone 7 Plus 32GB Black",
+    "color": "black",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 500,
+    "fullPrice": 540,
+    "screen": "5.5” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-7-plus/black/00.webp",
+      "img/phones/apple-iphone-7-plus/black/01.webp",
+      "img/phones/apple-iphone-7-plus/black/02.webp",
+      "img/phones/apple-iphone-7-plus/black/03.webp",
+      "img/phones/apple-iphone-7-plus/black/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-8-64gb-gold",
+    "number": 3,
+    "model": "apple-iphone-8",
+    "category": "phones",
+    "name": "Apple iPhone 8 64GB Gold",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2017,
+    "price": 550,
+    "fullPrice": 600,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-8/gold/00.webp",
+      "img/phones/apple-iphone-8/gold/01.webp",
+      "img/phones/apple-iphone-8/gold/02.webp",
+      "img/phones/apple-iphone-8/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-black",
+    "number": 4,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB Black",
+    "color": "black",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/black/00.webp",
+      "img/phones/apple-iphone-11/black/01.webp",
+      "img/phones/apple-iphone-11/black/02.webp",
+      "img/phones/apple-iphone-11/black/03.webp",
+      "img/phones/apple-iphone-11/black/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-128gb-yellow",
+    "number": 5,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB Yellow",
+    "color": "yellow",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 1050,
+    "fullPrice": 1100,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/yellow/00.webp",
+      "img/phones/apple-iphone-11/yellow/01.webp",
+      "img/phones/apple-iphone-11/yellow/02.webp",
+      "img/phones/apple-iphone-11/yellow/03.webp",
+      "img/phones/apple-iphone-11/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-256gb-green",
+    "number": 6,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB Green",
+    "color": "green",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1115,
+    "fullPrice": 1172,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/green/00.webp",
+      "img/phones/apple-iphone-11/green/01.webp",
+      "img/phones/apple-iphone-11/green/02.webp",
+      "img/phones/apple-iphone-11/green/03.webp",
+      "img/phones/apple-iphone-11/green/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-64gb-gold",
+    "number": 7,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 64GB Gold",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1270,
+    "fullPrice": 1312,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/gold/00.webp",
+      "img/phones/apple-iphone-11-pro/gold/01.webp",
+      "img/phones/apple-iphone-11-pro/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-256gb-midnightgreen",
+    "number": 8,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 256GB Midnight green",
+    "color": "midnightgreen",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1570,
+    "fullPrice": 1640,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/02.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-512gb-silver",
+    "number": 9,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 512GB Silver",
+    "color": "silver",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1780,
+    "fullPrice": 1880,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/silver/00.webp",
+      "img/phones/apple-iphone-11-pro/silver/01.webp",
+      "img/phones/apple-iphone-11-pro/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-64gb-spacegray",
+    "number": 10,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1400,
+    "fullPrice": 1480,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-256gb-gold",
+    "number": 11,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1680,
+    "fullPrice": 1776,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-512gb-spacegray",
+    "number": 12,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 512GB Space Gray",
+    "color": "spacegray",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1930,
+    "fullPrice": 2020,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-64gb-red",
+    "number": 13,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 64GB Red",
+    "color": "red",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 670,
+    "fullPrice": 712,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/red/00.webp",
+      "img/phones/apple-iphone-xr/red/01.webp",
+      "img/phones/apple-iphone-xr/red/02.webp",
+      "img/phones/apple-iphone-xr/red/03.webp",
+      "img/phones/apple-iphone-xr/red/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-128gb-white",
+    "number": 14,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 128GB White",
+    "color": "white",
+    "capacity": "128GB",
+    "year": 2018,
+    "price": 815,
+    "fullPrice": 880,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/white/00.webp",
+      "img/phones/apple-iphone-xr/white/01.webp",
+      "img/phones/apple-iphone-xr/white/02.webp",
+      "img/phones/apple-iphone-xr/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-64gb-spacegray",
+    "number": 15,
+    "model": "apple-iphone-xs",
+    "category": "phones",
+    "name": "Apple iPhone XS 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 720,
+    "fullPrice": 760,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs/spacegray/00.webp",
+      "img/phones/apple-iphone-xs/spacegray/01.webp",
+      "img/phones/apple-iphone-xs/spacegray/02.webp",
+      "img/phones/apple-iphone-xs/spacegray/03.webp",
+      "img/phones/apple-iphone-xs/spacegray/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-64gb-gold",
+    "number": 16,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 64GB Gold",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 900,
+    "fullPrice": 960,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/gold/00.webp",
+      "img/phones/apple-iphone-xs-max/gold/01.webp",
+      "img/phones/apple-iphone-xs-max/gold/02.webp",
+      "img/phones/apple-iphone-xs-max/gold/03.webp",
+      "img/phones/apple-iphone-xs-max/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-256gb-silver",
+    "number": 17,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2018,
+    "price": 1000,
+    "fullPrice": 1080,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/silver/00.webp",
+      "img/phones/apple-iphone-xs-max/silver/01.webp",
+      "img/phones/apple-iphone-xs-max/silver/02.webp",
+      "img/phones/apple-iphone-xs-max/silver/03.webp",
+      "img/phones/apple-iphone-xs-max/silver/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-32gb-gold",
+    "number": 18,
+    "model": "apple-iphone-7",
+    "category": "phones",
+    "name": "Apple iPhone 7 32GB Gold",
+    "color": "gold",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 375,
+    "fullPrice": 400,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-7/gold/00.webp",
+      "img/phones/apple-iphone-7/gold/01.webp",
+      "img/phones/apple-iphone-7/gold/02.webp",
+      "img/phones/apple-iphone-7/gold/03.webp",
+      "img/phones/apple-iphone-7/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-plus-32gb-silver",
+    "number": 19,
+    "model": "apple-iphone-7-plus",
+    "category": "phones",
+    "name": "Apple iPhone 7 Plus 32GB Silver",
+    "color": "silver",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 500,
+    "fullPrice": 540,
+    "screen": "5.5” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-7-plus/silver/00.webp",
+      "img/phones/apple-iphone-7-plus/silver/01.webp",
+      "img/phones/apple-iphone-7-plus/silver/02.webp",
+      "img/phones/apple-iphone-7-plus/silver/03.webp",
+      "img/phones/apple-iphone-7-plus/silver/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-8-64gb-spacegray",
+    "number": 20,
+    "model": "apple-iphone-8",
+    "category": "phones",
+    "name": "Apple iPhone 8 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2017,
+    "price": 550,
+    "fullPrice": 600,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-8/spacegray/00.webp",
+      "img/phones/apple-iphone-8/spacegray/01.webp",
+      "img/phones/apple-iphone-8/spacegray/02.webp",
+      "img/phones/apple-iphone-8/spacegray/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-green",
+    "number": 21,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB Green",
+    "color": "green",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/green/00.webp",
+      "img/phones/apple-iphone-11/green/01.webp",
+      "img/phones/apple-iphone-11/green/02.webp",
+      "img/phones/apple-iphone-11/green/03.webp",
+      "img/phones/apple-iphone-11/green/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-128gb-purple",
+    "number": 22,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB Purple",
+    "color": "purple",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 1050,
+    "fullPrice": 1100,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/purple/00.webp",
+      "img/phones/apple-iphone-11/purple/01.webp",
+      "img/phones/apple-iphone-11/purple/02.webp",
+      "img/phones/apple-iphone-11/purple/03.webp",
+      "img/phones/apple-iphone-11/purple/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-256gb-yellow",
+    "number": 23,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB Yellow",
+    "color": "yellow",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1115,
+    "fullPrice": 1172,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/yellow/00.webp",
+      "img/phones/apple-iphone-11/yellow/01.webp",
+      "img/phones/apple-iphone-11/yellow/02.webp",
+      "img/phones/apple-iphone-11/yellow/03.webp",
+      "img/phones/apple-iphone-11/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-256gb-gold",
+    "number": 24,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1570,
+    "fullPrice": 1640,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/gold/00.webp",
+      "img/phones/apple-iphone-11-pro/gold/01.webp",
+      "img/phones/apple-iphone-11-pro/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-512gb-spacegray",
+    "number": 25,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 512GB Space Gray",
+    "color": "spacegray",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1780,
+    "fullPrice": 1880,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-64gb-silver",
+    "number": 26,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1400,
+    "fullPrice": 1480,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/silver/00.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/01.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-256gb-midnightgreen",
+    "number": 27,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 256GB Midnight Green",
+    "color": "midnightgreen",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1680,
+    "fullPrice": 1776,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-512gb-silver",
+    "number": 28,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 512GB Silver",
+    "color": "silver",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1930,
+    "fullPrice": 2020,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/silver/00.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/01.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-64gb-white",
+    "number": 29,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 64GB White",
+    "color": "white",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 670,
+    "fullPrice": 712,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/white/00.webp",
+      "img/phones/apple-iphone-xr/white/01.webp",
+      "img/phones/apple-iphone-xr/white/02.webp",
+      "img/phones/apple-iphone-xr/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-128gb-coral",
+    "number": 30,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 128GB Coral",
+    "color": "coral",
+    "capacity": "128GB",
+    "year": 2018,
+    "price": 815,
+    "fullPrice": 880,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/coral/00.webp",
+      "img/phones/apple-iphone-xr/coral/01.webp",
+      "img/phones/apple-iphone-xr/coral/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-64gb-gold",
+    "number": 31,
+    "model": "apple-iphone-xs",
+    "category": "phones",
+    "name": "Apple iPhone XS 64GB Gold",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 720,
+    "fullPrice": 760,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs/gold/00.webp",
+      "img/phones/apple-iphone-xs/gold/01.webp",
+      "img/phones/apple-iphone-xs/gold/02.webp",
+      "img/phones/apple-iphone-xs/gold/03.webp",
+      "img/phones/apple-iphone-xs/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-256gb-spacegray",
+    "number": 32,
+    "model": "apple-iphone-xs",
+    "category": "phones",
+    "name": "Apple iPhone XS 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2018,
+    "price": 900,
+    "fullPrice": 960,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs/spacegray/00.webp",
+      "img/phones/apple-iphone-xs/spacegray/01.webp",
+      "img/phones/apple-iphone-xs/spacegray/02.webp",
+      "img/phones/apple-iphone-xs/spacegray/03.webp",
+      "img/phones/apple-iphone-xs/spacegray/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-64gb-silver",
+    "number": 33,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 900,
+    "fullPrice": 960,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/silver/00.webp",
+      "img/phones/apple-iphone-xs-max/silver/01.webp",
+      "img/phones/apple-iphone-xs-max/silver/02.webp",
+      "img/phones/apple-iphone-xs-max/silver/03.webp",
+      "img/phones/apple-iphone-xs-max/silver/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-256gb-gold",
+    "number": 34,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2018,
+    "price": 1000,
+    "fullPrice": 1080,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/gold/00.webp",
+      "img/phones/apple-iphone-xs-max/gold/01.webp",
+      "img/phones/apple-iphone-xs-max/gold/02.webp",
+      "img/phones/apple-iphone-xs-max/gold/03.webp",
+      "img/phones/apple-iphone-xs-max/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-32gb-rosegold",
+    "number": 35,
+    "model": "apple-iphone-7",
+    "category": "phones",
+    "name": "Apple iPhone 7 32GB Rosegold",
+    "color": "rosegold",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 375,
+    "fullPrice": 400,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-7/rosegold/00.webp",
+      "img/phones/apple-iphone-7/rosegold/01.webp",
+      "img/phones/apple-iphone-7/rosegold/02.webp",
+      "img/phones/apple-iphone-7/rosegold/03.webp",
+      "img/phones/apple-iphone-7/rosegold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-purple",
+    "number": 36,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB Purple",
+    "color": "purple",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/purple/00.webp",
+      "img/phones/apple-iphone-11/purple/01.webp",
+      "img/phones/apple-iphone-11/purple/02.webp",
+      "img/phones/apple-iphone-11/purple/03.webp",
+      "img/phones/apple-iphone-11/purple/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-red",
+    "number": 37,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB Red",
+    "color": "red",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/red/00.webp",
+      "img/phones/apple-iphone-11/red/01.webp",
+      "img/phones/apple-iphone-11/red/02.webp",
+      "img/phones/apple-iphone-11/red/03.webp",
+      "img/phones/apple-iphone-11/red/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-128gb-black",
+    "number": 38,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB Black",
+    "color": "black",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 1050,
+    "fullPrice": 1100,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/black/00.webp",
+      "img/phones/apple-iphone-11/black/01.webp",
+      "img/phones/apple-iphone-11/black/02.webp",
+      "img/phones/apple-iphone-11/black/03.webp",
+      "img/phones/apple-iphone-11/black/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-256gb-red",
+    "number": 39,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB Red",
+    "color": "red",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1115,
+    "fullPrice": 1172,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/red/00.webp",
+      "img/phones/apple-iphone-11/red/01.webp",
+      "img/phones/apple-iphone-11/red/02.webp",
+      "img/phones/apple-iphone-11/red/03.webp",
+      "img/phones/apple-iphone-11/red/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-64gb-midnightgreen",
+    "number": 40,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 64GB Midnight green",
+    "color": "midnightgreen",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1270,
+    "fullPrice": 1312,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/02.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-256gb-silver",
+    "number": 41,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1570,
+    "fullPrice": 1640,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/silver/00.webp",
+      "img/phones/apple-iphone-11-pro/silver/01.webp",
+      "img/phones/apple-iphone-11-pro/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-512gb-gold",
+    "number": 42,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 512GB Gold",
+    "color": "gold",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1780,
+    "fullPrice": 1880,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/gold/00.webp",
+      "img/phones/apple-iphone-11-pro/gold/01.webp",
+      "img/phones/apple-iphone-11-pro/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-64gb-midnightgreen",
+    "number": 43,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 64GB Midnight Green",
+    "color": "midnightgreen",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1400,
+    "fullPrice": 1480,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro-max/midnightgreen/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-256gb-spacegray",
+    "number": 44,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1680,
+    "fullPrice": 1776,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro-max/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-64gb-coral",
+    "number": 45,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 64GB Coral",
+    "color": "coral",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 670,
+    "fullPrice": 712,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/coral/00.webp",
+      "img/phones/apple-iphone-xr/coral/01.webp",
+      "img/phones/apple-iphone-xr/coral/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-128gb-red",
+    "number": 46,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 128GB Red",
+    "color": "red",
+    "capacity": "128GB",
+    "year": 2018,
+    "price": 815,
+    "fullPrice": 880,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/red/00.webp",
+      "img/phones/apple-iphone-xr/red/01.webp",
+      "img/phones/apple-iphone-xr/red/02.webp",
+      "img/phones/apple-iphone-xr/red/03.webp",
+      "img/phones/apple-iphone-xr/red/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-256gb-gold",
+    "number": 47,
+    "model": "apple-iphone-xs",
+    "category": "phones",
+    "name": "Apple iPhone XS 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2018,
+    "price": 900,
+    "fullPrice": 960,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs/gold/00.webp",
+      "img/phones/apple-iphone-xs/gold/01.webp",
+      "img/phones/apple-iphone-xs/gold/02.webp",
+      "img/phones/apple-iphone-xs/gold/03.webp",
+      "img/phones/apple-iphone-xs/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-64gb-spacegray",
+    "number": 48,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 900,
+    "fullPrice": 960,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/spacegray/00.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/01.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/02.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/03.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-plus-32gb-rosegold",
+    "number": 49,
+    "model": "apple-iphone-7-plus",
+    "category": "phones",
+    "name": "Apple iPhone 7 Plus 32GB Rosegold",
+    "color": "rosegold",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 500,
+    "fullPrice": 540,
+    "screen": "5.5” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-7-plus/rosegold/00.webp",
+      "img/phones/apple-iphone-7-plus/rosegold/01.webp",
+      "img/phones/apple-iphone-7-plus/rosegold/02.webp",
+      "img/phones/apple-iphone-7-plus/rosegold/03.webp",
+      "img/phones/apple-iphone-7-plus/rosegold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-white",
+    "number": 50,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB White",
+    "color": "white",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/white/00.webp",
+      "img/phones/apple-iphone-11/white/01.webp",
+      "img/phones/apple-iphone-11/white/02.webp",
+      "img/phones/apple-iphone-11/white/03.webp",
+      "img/phones/apple-iphone-11/white/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-128gb-green",
+    "number": 51,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB Green",
+    "color": "green",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 1050,
+    "fullPrice": 1100,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/green/00.webp",
+      "img/phones/apple-iphone-11/green/01.webp",
+      "img/phones/apple-iphone-11/green/02.webp",
+      "img/phones/apple-iphone-11/green/03.webp",
+      "img/phones/apple-iphone-11/green/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-128gb-white",
+    "number": 52,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 128GB White",
+    "color": "white",
+    "capacity": "128GB",
+    "year": 2019,
+    "price": 1050,
+    "fullPrice": 1100,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/white/00.webp",
+      "img/phones/apple-iphone-11/white/01.webp",
+      "img/phones/apple-iphone-11/white/02.webp",
+      "img/phones/apple-iphone-11/white/03.webp",
+      "img/phones/apple-iphone-11/white/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-256gb-black",
+    "number": 53,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB Black",
+    "color": "black",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1115,
+    "fullPrice": 1172,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/black/00.webp",
+      "img/phones/apple-iphone-11/black/01.webp",
+      "img/phones/apple-iphone-11/black/02.webp",
+      "img/phones/apple-iphone-11/black/03.webp",
+      "img/phones/apple-iphone-11/black/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-256gb-white",
+    "number": 54,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 256GB White",
+    "color": "white",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1115,
+    "fullPrice": 1172,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/white/00.webp",
+      "img/phones/apple-iphone-11/white/01.webp",
+      "img/phones/apple-iphone-11/white/02.webp",
+      "img/phones/apple-iphone-11/white/03.webp",
+      "img/phones/apple-iphone-11/white/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-64gb-spacegray",
+    "number": 55,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1270,
+    "fullPrice": 1312,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-512gb-midnightgreen",
+    "number": 56,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 512GB Midnight green",
+    "color": "midnightgreen",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1780,
+    "fullPrice": 1880,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/midnightgreen/00.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/01.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/02.webp",
+      "img/phones/apple-iphone-11-pro/midnightgreen/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-256gb-silver",
+    "number": 58,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1680,
+    "fullPrice": 1776,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/silver/00.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/01.webp",
+      "img/phones/apple-iphone-11-pro-max/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-128gb-yellow",
+    "number": 60,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 128GB Yellow",
+    "color": "yellow",
+    "capacity": "128GB",
+    "year": 2018,
+    "price": 815,
+    "fullPrice": 880,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/yellow/00.webp",
+      "img/phones/apple-iphone-xr/yellow/01.webp",
+      "img/phones/apple-iphone-xr/yellow/02.webp",
+      "img/phones/apple-iphone-xr/yellow/03.webp",
+      "img/phones/apple-iphone-xr/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-32gb-silver",
+    "number": 61,
+    "model": "apple-iphone-7",
+    "category": "phones",
+    "name": "Apple iPhone 7 32GB Silver",
+    "color": "silver",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 375,
+    "fullPrice": 400,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-7/silver/00.webp",
+      "img/phones/apple-iphone-7/silver/01.webp",
+      "img/phones/apple-iphone-7/silver/02.webp",
+      "img/phones/apple-iphone-7/silver/03.webp",
+      "img/phones/apple-iphone-7/silver/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-max-512gb-gold",
+    "number": 63,
+    "model": "apple-iphone-11-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro Max 512GB Gold",
+    "color": "gold",
+    "capacity": "512GB",
+    "year": 2019,
+    "price": 1930,
+    "fullPrice": 2020,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-11-pro-max/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-64gb-yellow",
+    "number": 64,
+    "model": "apple-iphone-11",
+    "category": "phones",
+    "name": "Apple iPhone 11 64GB Yellow",
+    "color": "yellow",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 880,
+    "fullPrice": 932,
+    "screen": "6.1” IPS",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11/yellow/00.webp",
+      "img/phones/apple-iphone-11/yellow/01.webp",
+      "img/phones/apple-iphone-11/yellow/02.webp",
+      "img/phones/apple-iphone-11/yellow/03.webp",
+      "img/phones/apple-iphone-11/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-256gb-spacegray",
+    "number": 65,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 1570,
+    "fullPrice": 1640,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/spacegray/00.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/01.webp",
+      "img/phones/apple-iphone-11-pro/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-8-64gb-silver",
+    "number": 66,
+    "model": "apple-iphone-8",
+    "category": "phones",
+    "name": "Apple iPhone 8 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2017,
+    "price": 550,
+    "fullPrice": 600,
+    "screen": "4.7” IPS",
+    "ram": "2GB",
+    "images": [
+      "img/phones/apple-iphone-8/silver/00.webp",
+      "img/phones/apple-iphone-8/silver/01.webp",
+      "img/phones/apple-iphone-8/silver/02.webp",
+      "img/phones/apple-iphone-8/silver/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xs-max-256gb-spacegray",
+    "number": 68,
+    "model": "apple-iphone-xs-max",
+    "category": "phones",
+    "name": "Apple iPhone XS Max 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2018,
+    "price": 1000,
+    "fullPrice": 1080,
+    "screen": "6.5” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-xs-max/spacegray/00.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/01.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/02.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/03.webp",
+      "img/phones/apple-iphone-xs-max/spacegray/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-7-plus-32gb-gold",
+    "number": 69,
+    "model": "apple-iphone-7-plus",
+    "category": "phones",
+    "name": "Apple iPhone 7 Plus 32GB Gold",
+    "color": "gold",
+    "capacity": "32GB",
+    "year": 2016,
+    "price": 500,
+    "fullPrice": 540,
+    "screen": "5.5” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-7-plus/gold/00.webp",
+      "img/phones/apple-iphone-7-plus/gold/01.webp",
+      "img/phones/apple-iphone-7-plus/gold/02.webp",
+      "img/phones/apple-iphone-7-plus/gold/03.webp",
+      "img/phones/apple-iphone-7-plus/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-11-pro-64gb-silver",
+    "number": 70,
+    "model": "apple-iphone-11-pro",
+    "category": "phones",
+    "name": "Apple iPhone 11 Pro 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 1270,
+    "fullPrice": 1312,
+    "screen": "5.8” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-11-pro/silver/00.webp",
+      "img/phones/apple-iphone-11-pro/silver/01.webp",
+      "img/phones/apple-iphone-11-pro/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-xr-64gb-yellow",
+    "number": 71,
+    "model": "apple-iphone-xr",
+    "category": "phones",
+    "name": "Apple iPhone XR 64GB Yellow",
+    "color": "yellow",
+    "capacity": "64GB",
+    "year": 2018,
+    "price": 670,
+    "fullPrice": 712,
+    "screen": "6.1” IPS",
+    "ram": "3GB",
+    "images": [
+      "img/phones/apple-iphone-xr/yellow/00.webp",
+      "img/phones/apple-iphone-xr/yellow/01.webp",
+      "img/phones/apple-iphone-xr/yellow/02.webp",
+      "img/phones/apple-iphone-xr/yellow/03.webp",
+      "img/phones/apple-iphone-xr/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-128gb-midnight",
+    "number": 72,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 128GB Midnight",
+    "color": "midnight",
+    "capacity": "32GB",
+    "year": 2022,
+    "price": 980,
+    "fullPrice": 1056,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/midnight/00.webp",
+      "img/phones/apple-iphone-14/midnight/01.webp",
+      "img/phones/apple-iphone-14/midnight/02.webp",
+      "img/phones/apple-iphone-14/midnight/03.webp",
+      "img/phones/apple-iphone-14/midnight/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-256gb-midnight",
+    "number": 73,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 256GB Midnight",
+    "color": "midnight",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1120,
+    "fullPrice": 1200,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/midnight/00.webp",
+      "img/phones/apple-iphone-14/midnight/01.webp",
+      "img/phones/apple-iphone-14/midnight/02.webp",
+      "img/phones/apple-iphone-14/midnight/03.webp",
+      "img/phones/apple-iphone-14/midnight/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-512gb-midnight",
+    "number": 74,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 512GB Midnight",
+    "color": "midnight",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1420,
+    "fullPrice": 1500,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/midnight/00.webp",
+      "img/phones/apple-iphone-14/midnight/01.webp",
+      "img/phones/apple-iphone-14/midnight/02.webp",
+      "img/phones/apple-iphone-14/midnight/03.webp",
+      "img/phones/apple-iphone-14/midnight/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-128gb-yellow",
+    "number": 75,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 128GB Yellow",
+    "color": "yellow",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 980,
+    "fullPrice": 1056,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/yellow/00.webp",
+      "img/phones/apple-iphone-14/yellow/01.webp",
+      "img/phones/apple-iphone-14/yellow/02.webp",
+      "img/phones/apple-iphone-14/yellow/03.webp",
+      "img/phones/apple-iphone-14/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-256gb-yellow",
+    "number": 76,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 256GB Yellow",
+    "color": "yellow",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1120,
+    "fullPrice": 1200,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/yellow/00.webp",
+      "img/phones/apple-iphone-14/yellow/01.webp",
+      "img/phones/apple-iphone-14/yellow/02.webp",
+      "img/phones/apple-iphone-14/yellow/03.webp",
+      "img/phones/apple-iphone-14/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-512gb-yellow",
+    "number": 77,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 512GB Yellow",
+    "color": "yellow",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1420,
+    "fullPrice": 1500,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/yellow/00.webp",
+      "img/phones/apple-iphone-14/yellow/01.webp",
+      "img/phones/apple-iphone-14/yellow/02.webp",
+      "img/phones/apple-iphone-14/yellow/03.webp",
+      "img/phones/apple-iphone-14/yellow/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-128gb-purple",
+    "number": 78,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 128GB Purple",
+    "color": "purple",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 980,
+    "fullPrice": 1056,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/purple/00.webp",
+      "img/phones/apple-iphone-14/purple/01.webp",
+      "img/phones/apple-iphone-14/purple/02.webp",
+      "img/phones/apple-iphone-14/purple/03.webp",
+      "img/phones/apple-iphone-14/purple/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-256gb-purple",
+    "number": 79,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 256GB Purple",
+    "color": "purple",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1120,
+    "fullPrice": 1200,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/purple/00.webp",
+      "img/phones/apple-iphone-14/purple/01.webp",
+      "img/phones/apple-iphone-14/purple/02.webp",
+      "img/phones/apple-iphone-14/purple/03.webp",
+      "img/phones/apple-iphone-14/purple/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-512gb-purple",
+    "number": 80,
+    "model": "apple-iphone-14",
+    "category": "phones",
+    "name": "Apple iPhone 14 512GB Purple",
+    "color": "purple",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1420,
+    "fullPrice": 1500,
+    "screen": "6.1” IPS",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14/purple/00.webp",
+      "img/phones/apple-iphone-14/purple/01.webp",
+      "img/phones/apple-iphone-14/purple/02.webp",
+      "img/phones/apple-iphone-14/purple/03.webp",
+      "img/phones/apple-iphone-14/purple/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-128gb-spaceblack",
+    "number": 81,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 128GB Space Black",
+    "color": "spaceblack",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 1068,
+    "fullPrice": 1156,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/spaceblack/00.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/01.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/02.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/03.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-256gb-spaceblack",
+    "number": 82,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 256GB Space Black",
+    "color": "spaceblack",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1220,
+    "fullPrice": 1300,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/spaceblack/00.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/01.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/02.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/03.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-512gb-spaceblack",
+    "number": 83,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 512GB Space Black",
+    "color": "spaceblack",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1530,
+    "fullPrice": 1600,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/spaceblack/00.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/01.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/02.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/03.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-1tb-spaceblack",
+    "number": 84,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 1TB Space Black",
+    "color": "spaceblack",
+    "capacity": "1TB",
+    "year": 2022,
+    "price": 1520,
+    "fullPrice": 1740,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/spaceblack/00.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/01.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/02.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/03.webp",
+      "img/phones/apple-iphone-14-pro/spaceblack/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-64gb-purple",
+    "number": 85,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 64GB Purple",
+    "color": "purple",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 740,
+    "fullPrice": 810,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/purple/00.webp",
+      "img/phones/apple-iphone-12/purple/01.webp",
+      "img/phones/apple-iphone-12/purple/02.webp",
+      "img/phones/apple-iphone-12/purple/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-128gb-purple",
+    "number": 86,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 128GB Purple",
+    "color": "purple",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 800,
+    "fullPrice": 880,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/purple/00.webp",
+      "img/phones/apple-iphone-12/purple/01.webp",
+      "img/phones/apple-iphone-12/purple/02.webp",
+      "img/phones/apple-iphone-12/purple/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-256gb-purple",
+    "number": 87,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 256GB Purple",
+    "color": "purple",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 940,
+    "fullPrice": 1020,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/purple/00.webp",
+      "img/phones/apple-iphone-12/purple/01.webp",
+      "img/phones/apple-iphone-12/purple/02.webp",
+      "img/phones/apple-iphone-12/purple/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-64gb-white",
+    "number": 88,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 64GB White",
+    "color": "white",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 740,
+    "fullPrice": 810,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/white/00.webp",
+      "img/phones/apple-iphone-12/white/01.webp",
+      "img/phones/apple-iphone-12/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-128gb-white",
+    "number": 89,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 128GB White",
+    "color": "white",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 800,
+    "fullPrice": 880,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/white/00.webp",
+      "img/phones/apple-iphone-12/white/01.webp",
+      "img/phones/apple-iphone-12/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-256gb-white",
+    "number": 90,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 256GB White",
+    "color": "white",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 940,
+    "fullPrice": 1020,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/white/00.webp",
+      "img/phones/apple-iphone-12/white/01.webp",
+      "img/phones/apple-iphone-12/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-64gb-red",
+    "number": 91,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 64GB Red",
+    "color": "red",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 740,
+    "fullPrice": 810,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/red/00.webp",
+      "img/phones/apple-iphone-12/red/01.webp",
+      "img/phones/apple-iphone-12/red/02.webp",
+      "img/phones/apple-iphone-12/red/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-128gb-red",
+    "number": 92,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 128GB Red",
+    "color": "red",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 800,
+    "fullPrice": 880,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/red/00.webp",
+      "img/phones/apple-iphone-12/red/01.webp",
+      "img/phones/apple-iphone-12/red/02.webp",
+      "img/phones/apple-iphone-12/red/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-256gb-red",
+    "number": 93,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 256GB Red",
+    "color": "red",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 940,
+    "fullPrice": 1020,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/red/00.webp",
+      "img/phones/apple-iphone-12/red/01.webp",
+      "img/phones/apple-iphone-12/red/02.webp",
+      "img/phones/apple-iphone-12/red/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-64gb-black",
+    "number": 94,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 64GB Black",
+    "color": "black",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 740,
+    "fullPrice": 810,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/black/00.webp",
+      "img/phones/apple-iphone-12/black/01.webp",
+      "img/phones/apple-iphone-12/black/02.webp",
+      "img/phones/apple-iphone-12/black/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-128gb-black",
+    "number": 95,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 128GB Black",
+    "color": "black",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 800,
+    "fullPrice": 880,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/black/00.webp",
+      "img/phones/apple-iphone-12/black/01.webp",
+      "img/phones/apple-iphone-12/black/02.webp",
+      "img/phones/apple-iphone-12/black/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-12-256gb-black",
+    "number": 96,
+    "model": "apple-iphone-12",
+    "category": "phones",
+    "name": "Apple iPhone 12 256GB Black",
+    "color": "black",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 940,
+    "fullPrice": 1020,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-12/black/00.webp",
+      "img/phones/apple-iphone-12/black/01.webp",
+      "img/phones/apple-iphone-12/black/02.webp",
+      "img/phones/apple-iphone-12/black/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-64gb-blue",
+    "number": 97,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 64GB Blue",
+    "color": "blue",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 760,
+    "fullPrice": 890,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/blue/00.webp",
+      "img/phones/apple-iphone-13-mini/blue/01.webp",
+      "img/phones/apple-iphone-13-mini/blue/02.webp",
+      "img/phones/apple-iphone-13-mini/blue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-128gb-blue",
+    "number": 98,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Mini 128GB Blue",
+    "color": "blue",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 820,
+    "fullPrice": 900,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/blue/00.webp",
+      "img/phones/apple-iphone-13-mini/blue/01.webp",
+      "img/phones/apple-iphone-13-mini/blue/02.webp",
+      "img/phones/apple-iphone-13-mini/blue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-256gb-blue",
+    "number": 99,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Mini 256GB Blue",
+    "color": "blue",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 1040,
+    "fullPrice": 1120,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/blue/00.webp",
+      "img/phones/apple-iphone-13-mini/blue/01.webp",
+      "img/phones/apple-iphone-13-mini/blue/02.webp",
+      "img/phones/apple-iphone-13-mini/blue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-64gb-white",
+    "number": 100,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 64GB White",
+    "color": "white",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 760,
+    "fullPrice": 890,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/white/00.webp",
+      "img/phones/apple-iphone-13-mini/white/01.webp",
+      "img/phones/apple-iphone-13-mini/white/02.webp",
+      "img/phones/apple-iphone-13-mini/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-128gb-white",
+    "number": 101,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 128GB White",
+    "color": "white",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 820,
+    "fullPrice": 900,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/white/00.webp",
+      "img/phones/apple-iphone-13-mini/white/01.webp",
+      "img/phones/apple-iphone-13-mini/white/02.webp",
+      "img/phones/apple-iphone-13-mini/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-256gb-white",
+    "number": 102,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 256GB White",
+    "color": "white",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 1040,
+    "fullPrice": 1120,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/white/00.webp",
+      "img/phones/apple-iphone-13-mini/white/01.webp",
+      "img/phones/apple-iphone-13-mini/white/02.webp",
+      "img/phones/apple-iphone-13-mini/white/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-64gb-pink",
+    "number": 103,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 64GB Pink",
+    "color": "pink",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 760,
+    "fullPrice": 890,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/pink/00.webp",
+      "img/phones/apple-iphone-13-mini/pink/01.webp",
+      "img/phones/apple-iphone-13-mini/pink/02.webp",
+      "img/phones/apple-iphone-13-mini/pink/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-128gb-pink",
+    "number": 104,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 128GB Pink",
+    "color": "pink",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 820,
+    "fullPrice": 900,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/pink/00.webp",
+      "img/phones/apple-iphone-13-mini/pink/01.webp",
+      "img/phones/apple-iphone-13-mini/pink/02.webp",
+      "img/phones/apple-iphone-13-mini/pink/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-256gb-pink",
+    "number": 105,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 256GB Pink",
+    "color": "pink",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 1040,
+    "fullPrice": 1120,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/pink/00.webp",
+      "img/phones/apple-iphone-13-mini/pink/01.webp",
+      "img/phones/apple-iphone-13-mini/pink/02.webp",
+      "img/phones/apple-iphone-13-mini/pink/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-64gb-midnight",
+    "number": 106,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 64GB Midnight",
+    "color": "midnight",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 760,
+    "fullPrice": 890,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/midnight/00.webp",
+      "img/phones/apple-iphone-13-mini/midnight/01.webp",
+      "img/phones/apple-iphone-13-mini/midnight/02.webp",
+      "img/phones/apple-iphone-13-mini/midnight/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-128gb-midnight",
+    "number": 107,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 128GB Midnight",
+    "color": "midnight",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 820,
+    "fullPrice": 900,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/midnight/00.webp",
+      "img/phones/apple-iphone-13-mini/midnight/01.webp",
+      "img/phones/apple-iphone-13-mini/midnight/02.webp",
+      "img/phones/apple-iphone-13-mini/midnight/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-mini-256gb-midnight",
+    "number": 108,
+    "model": "apple-iphone-13-mini",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro 256GB Midnight",
+    "color": "midnight",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 1040,
+    "fullPrice": 1120,
+    "screen": "6.1” OLED",
+    "ram": "4GB",
+    "images": [
+      "img/phones/apple-iphone-13-mini/midnight/00.webp",
+      "img/phones/apple-iphone-13-mini/midnight/01.webp",
+      "img/phones/apple-iphone-13-mini/midnight/02.webp",
+      "img/phones/apple-iphone-13-mini/midnight/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-128gb-sierrablue",
+    "number": 109,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 128GB Sierra Blue",
+    "color": "sierrablue",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 1068,
+    "fullPrice": 1156,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/sierrablue/00.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/01.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/02.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-256gb-sierrablue",
+    "number": 110,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 256GB Sierra Blue",
+    "color": "sierrablue",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1220,
+    "fullPrice": 1300,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/sierrablue/00.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/01.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/02.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-512gb-sierrablue",
+    "number": 111,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 512GB Sierra Blue",
+    "color": "sierrablue",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1530,
+    "fullPrice": 1600,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/sierrablue/00.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/01.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/02.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-1tb-sierrablue",
+    "number": 112,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 1TB Sierra Blue",
+    "color": "sierrablue",
+    "capacity": "1TB",
+    "year": 2022,
+    "price": 1520,
+    "fullPrice": 1740,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/sierrablue/00.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/01.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/02.webp",
+      "img/phones/apple-iphone-13-pro-max/sierrablue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-128gb-gold",
+    "number": 113,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 128GB Gold",
+    "color": "gold",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 1068,
+    "fullPrice": 1156,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/02.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-256gb-gold",
+    "number": 114,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1220,
+    "fullPrice": 1300,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/02.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-512gb-gold",
+    "number": 115,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 512GB Gold",
+    "color": "gold",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1530,
+    "fullPrice": 1600,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/02.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-1tb-gold",
+    "number": 116,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 1TB Gold",
+    "color": "gold",
+    "capacity": "1TB",
+    "year": 2022,
+    "price": 1520,
+    "fullPrice": 1740,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/gold/00.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/01.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/02.webp",
+      "img/phones/apple-iphone-13-pro-max/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-128gb-graphite",
+    "number": 117,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 128GB Graphite",
+    "color": "graphite",
+    "capacity": "128GB",
+    "year": 2022,
+    "price": 1068,
+    "fullPrice": 1156,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/graphite/00.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/01.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/02.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-256gb-graphite",
+    "number": 118,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 256GB Graphite",
+    "color": "graphite",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1220,
+    "fullPrice": 1300,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/graphite/00.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/01.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/02.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-512gb-graphite",
+    "number": 119,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 512GB Graphite",
+    "color": "graphite",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1530,
+    "fullPrice": 1600,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/graphite/00.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/01.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/02.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/03.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-13-pro-max-1tb-graphite",
+    "number": 120,
+    "model": "apple-iphone-13-pro-max",
+    "category": "phones",
+    "name": "Apple iPhone 13 Pro Max 1TB Graphite",
+    "color": "graphite",
+    "capacity": "1TB",
+    "year": 2022,
+    "price": 1520,
+    "fullPrice": 1740,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-13-pro-max/graphite/00.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/01.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/02.webp",
+      "img/phones/apple-iphone-13-pro-max/graphite/03.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-38mm-space-gray",
+    "number": 121,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 38mm Space Gray",
+    "color": "space gray",
+    "capacity": "38mm",
+    "year": 2017,
+    "price": 169,
+    "fullPrice": 199,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/space-gray/00.webp",
+      "img/accessories/apple-watch-series-3/space-gray/01.webp",
+      "img/accessories/apple-watch-series-3/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-42mm-space-gray",
+    "number": 122,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 42mm Space Gray",
+    "color": "space gray",
+    "capacity": "42mm",
+    "year": 2017,
+    "price": 219,
+    "fullPrice": 250,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/space-gray/00.webp",
+      "img/accessories/apple-watch-series-3/space-gray/01.webp",
+      "img/accessories/apple-watch-series-3/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-38mm-gold",
+    "number": 123,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 38mm Gold",
+    "color": "gold",
+    "capacity": "38mm",
+    "year": 2017,
+    "price": 169,
+    "fullPrice": 199,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/gold/00.webp",
+      "img/accessories/apple-watch-series-3/gold/01.webp",
+      "img/accessories/apple-watch-series-3/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-42mm-gold",
+    "number": 124,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 42mm Gold",
+    "color": "gold",
+    "capacity": "42mm",
+    "year": 2017,
+    "price": 219,
+    "fullPrice": 250,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/gold/00.webp",
+      "img/accessories/apple-watch-series-3/gold/01.webp",
+      "img/accessories/apple-watch-series-3/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-38mm-silver",
+    "number": 125,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 38mm Silver",
+    "color": "silver",
+    "capacity": "38mm",
+    "year": 2017,
+    "price": 169,
+    "fullPrice": 199,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/silver/00.webp",
+      "img/accessories/apple-watch-series-3/silver/01.webp",
+      "img/accessories/apple-watch-series-3/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-3-42mm-silver",
+    "number": 126,
+    "model": "apple-watch-series-3",
+    "category": "accessories",
+    "name": "Apple Watch Series 3 42mm Silver",
+    "color": "silver",
+    "capacity": "42mm",
+    "year": 2017,
+    "price": 219,
+    "fullPrice": 250,
+    "screen": "1.3” OLED",
+    "ram": "768MB",
+    "images": [
+      "img/accessories/apple-watch-series-3/silver/00.webp",
+      "img/accessories/apple-watch-series-3/silver/01.webp",
+      "img/accessories/apple-watch-series-3/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-40mm-space-gray",
+    "number": 127,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 40mm Space Gray",
+    "color": "space gray",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 329,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/space-gray/00.webp",
+      "img/accessories/apple-watch-series-6/space-gray/01.webp",
+      "img/accessories/apple-watch-series-6/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-44mm-space-gray",
+    "number": 128,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 44mm Space Gray",
+    "color": "space gray",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 359,
+    "fullPrice": 429,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/space-gray/00.webp",
+      "img/accessories/apple-watch-series-6/space-gray/01.webp",
+      "img/accessories/apple-watch-series-6/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-40mm-silver",
+    "number": 129,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 40mm Silver",
+    "color": "silver",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 329,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/silver/00.webp",
+      "img/accessories/apple-watch-series-6/silver/01.webp",
+      "img/accessories/apple-watch-series-6/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-44mm-silver",
+    "number": 130,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 44mm Silver",
+    "color": "silver",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 359,
+    "fullPrice": 429,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/silver/00.webp",
+      "img/accessories/apple-watch-series-6/silver/01.webp",
+      "img/accessories/apple-watch-series-6/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-40mm-gold",
+    "number": 131,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 40mm Gold",
+    "color": "gold",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 329,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/gold/00.webp",
+      "img/accessories/apple-watch-series-6/gold/01.webp",
+      "img/accessories/apple-watch-series-6/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-44mm-gold",
+    "number": 132,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 44mm Gold",
+    "color": "gold",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 359,
+    "fullPrice": 429,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/gold/00.webp",
+      "img/accessories/apple-watch-series-6/gold/01.webp",
+      "img/accessories/apple-watch-series-6/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-40mm-blue",
+    "number": 133,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 40mm Blue",
+    "color": "blue",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 329,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/blue/00.webp",
+      "img/accessories/apple-watch-series-6/blue/01.webp",
+      "img/accessories/apple-watch-series-6/blue/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-44mm-blue",
+    "number": 134,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 44mm Blue",
+    "color": "blue",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 359,
+    "fullPrice": 429,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/blue/00.webp",
+      "img/accessories/apple-watch-series-6/blue/01.webp",
+      "img/accessories/apple-watch-series-6/blue/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-40mm-red",
+    "number": 135,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 40mm Red",
+    "color": "red",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 329,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/red/00.webp",
+      "img/accessories/apple-watch-series-6/red/01.webp",
+      "img/accessories/apple-watch-series-6/red/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-6-44mm-red",
+    "number": 136,
+    "model": "apple-watch-series-6",
+    "category": "accessories",
+    "name": "Apple Watch Series 6 44mm Red",
+    "color": "red",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 359,
+    "fullPrice": 429,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-6/red/00.webp",
+      "img/accessories/apple-watch-series-6/red/01.webp",
+      "img/accessories/apple-watch-series-6/red/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-40mm-silver",
+    "number": 137,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 40mm Silver",
+    "color": "silver",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 299,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/silver/00.webp",
+      "img/accessories/apple-watch-series-5/silver/01.webp",
+      "img/accessories/apple-watch-series-5/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-44mm-silver",
+    "number": 138,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 44mm Silver",
+    "color": "silver",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "1.78” LTPO OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/silver/00.webp",
+      "img/accessories/apple-watch-series-5/silver/01.webp",
+      "img/accessories/apple-watch-series-5/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-40mm-gold",
+    "number": 139,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 40mm Gold",
+    "color": "gold",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 299,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/gold/00.webp",
+      "img/accessories/apple-watch-series-5/gold/01.webp",
+      "img/accessories/apple-watch-series-5/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-44mm-gold",
+    "number": 140,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 44mm Gold",
+    "color": "gold",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "1.78” LTPO OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/gold/00.webp",
+      "img/accessories/apple-watch-series-5/gold/01.webp",
+      "img/accessories/apple-watch-series-5/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-40mm-space-gray",
+    "number": 141,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 40mm Space Gray",
+    "color": "space-gray",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 299,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/space-gray/00.webp",
+      "img/accessories/apple-watch-series-5/space-gray/01.webp",
+      "img/accessories/apple-watch-series-5/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-5-44mm-space-gray",
+    "number": 142,
+    "model": "apple-watch-series-5",
+    "category": "accessories",
+    "name": "Apple Watch Series 5 44mm Space Gray",
+    "color": "space-gray",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "1.78” LTPO OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-series-5/space-gray/00.webp",
+      "img/accessories/apple-watch-series-5/space-gray/01.webp",
+      "img/accessories/apple-watch-series-5/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-40mm-silver",
+    "number": 143,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 40mm Silver",
+    "color": "silver",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 349,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/silver/00.webp",
+      "img/accessories/apple-watch-series-4/silver/01.webp",
+      "img/accessories/apple-watch-series-4/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-44mm-silver",
+    "number": 144,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 44mm Silver",
+    "color": "silver",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 379,
+    "fullPrice": 429,
+    "screen": "1.78” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/silver/00.webp",
+      "img/accessories/apple-watch-series-4/silver/01.webp",
+      "img/accessories/apple-watch-series-4/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-40mm-gold",
+    "number": 145,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 40mm Gold",
+    "color": "gold",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 349,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/gold/00.webp",
+      "img/accessories/apple-watch-series-4/gold/01.webp",
+      "img/accessories/apple-watch-series-4/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-44mm-gold",
+    "number": 146,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 44mm Gold",
+    "color": "gold",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 379,
+    "fullPrice": 429,
+    "screen": "1.78” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/gold/00.webp",
+      "img/accessories/apple-watch-series-4/gold/01.webp",
+      "img/accessories/apple-watch-series-4/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-40mm-space-gray",
+    "number": 147,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 40mm Space Gray",
+    "color": "space-gray",
+    "capacity": "40mm",
+    "year": 2019,
+    "price": 349,
+    "fullPrice": 399,
+    "screen": "1.57” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/space-gray/00.webp",
+      "img/accessories/apple-watch-series-4/space-gray/01.webp",
+      "img/accessories/apple-watch-series-4/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-series-4-44mm-space-gray",
+    "number": 148,
+    "model": "apple-watch-series-4",
+    "category": "accessories",
+    "name": "Apple Watch Series 4 44mm Space Gray",
+    "color": "space-gray",
+    "capacity": "44mm",
+    "year": 2019,
+    "price": 379,
+    "fullPrice": 429,
+    "screen": "1.78” OLED",
+    "ram": "0.75GB",
+    "images": [
+      "img/accessories/apple-watch-series-4/space-gray/00.webp",
+      "img/accessories/apple-watch-series-4/space-gray/01.webp",
+      "img/accessories/apple-watch-series-4/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-40mm-silver",
+    "number": 149,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 40mm Silver",
+    "color": "silver",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 249,
+    "fullPrice": 279,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/silver/00.webp",
+      "img/accessories/apple-watch-se/silver/01.webp",
+      "img/accessories/apple-watch-se/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-44mm-silver",
+    "number": 150,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 44mm Silver",
+    "color": "silver",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 279,
+    "fullPrice": 309,
+    "screen": "1.78” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/silver/00.webp",
+      "img/accessories/apple-watch-se/silver/01.webp",
+      "img/accessories/apple-watch-se/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-40mm-gold",
+    "number": 151,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 40mm Gold",
+    "color": "gold",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 259,
+    "fullPrice": 279,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/gold/00.webp",
+      "img/accessories/apple-watch-se/gold/01.webp",
+      "img/accessories/apple-watch-se/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-44mm-gold",
+    "number": 152,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 44mm Gold",
+    "color": "gold",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 289,
+    "fullPrice": 309,
+    "screen": "1.78” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/gold/00.webp",
+      "img/accessories/apple-watch-se/gold/01.webp",
+      "img/accessories/apple-watch-se/gold/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-40mm-space-gray",
+    "number": 153,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 40mm Space Gray",
+    "color": "space gray",
+    "capacity": "40mm",
+    "year": 2020,
+    "price": 259,
+    "fullPrice": 279,
+    "screen": "1.57” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/space-gray/00.webp",
+      "img/accessories/apple-watch-se/space-gray/01.webp",
+      "img/accessories/apple-watch-se/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-watch-se-44mm-space-gray",
+    "number": 154,
+    "model": "apple-watch-se",
+    "category": "accessories",
+    "name": "Apple Watch SE 44mm Space Gray",
+    "color": "space gray",
+    "capacity": "44mm",
+    "year": 2020,
+    "price": 289,
+    "fullPrice": 309,
+    "screen": "1.78” OLED",
+    "ram": "1GB",
+    "images": [
+      "img/accessories/apple-watch-se/space-gray/00.webp",
+      "img/accessories/apple-watch-se/space-gray/01.webp",
+      "img/accessories/apple-watch-se/space-gray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-128gb-spacegray",
+    "number": 155,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 128GB Space Gray",
+    "color": "spacegray",
+    "capacity": "128GB",
+    "year": 2021,
+    "price": 749,
+    "fullPrice": 799,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-128gb-silver",
+    "number": 156,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 128GB Silver",
+    "color": "silver",
+    "capacity": "128GB",
+    "year": 2021,
+    "price": 749,
+    "fullPrice": 799,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/silver/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-256gb-spacegray",
+    "number": 157,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2021,
+    "price": 799,
+    "fullPrice": 829,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-256gb-silver",
+    "number": 158,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2021,
+    "price": 799,
+    "fullPrice": 829,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/silver/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-512gb-spacegray",
+    "number": 159,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 512GB Space Gray",
+    "color": "spacegray",
+    "capacity": "512GB",
+    "year": 2021,
+    "price": 819,
+    "fullPrice": 869,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-512gb-silver",
+    "number": 160,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 512GB Silver",
+    "color": "silver",
+    "capacity": "512GB",
+    "year": 2021,
+    "price": 819,
+    "fullPrice": 869,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/silver/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-1tb-spacegray",
+    "number": 161,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 1TB Space Gray",
+    "color": "spacegray",
+    "capacity": "1TB",
+    "year": 2021,
+    "price": 879,
+    "fullPrice": 899,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-1tb-silver",
+    "number": 162,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 1TB Silver",
+    "color": "silver",
+    "capacity": "1TB",
+    "year": 2021,
+    "price": 879,
+    "fullPrice": 899,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/silver/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-2tb-spacegray",
+    "number": 163,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 2TB Space Gray",
+    "color": "spacegray",
+    "capacity": "2TB",
+    "year": 2021,
+    "price": 939,
+    "fullPrice": 999,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-pro-11-2021-2tb-silver",
+    "number": 164,
+    "model": "apple-ipad-pro-11-2021",
+    "category": "tablets",
+    "name": "Apple iPad Pro 11 (2021) 2TB Silver",
+    "color": "silver",
+    "capacity": "2TB",
+    "year": 2021,
+    "price": 939,
+    "fullPrice": 999,
+    "screen": "11” Liquid Retina",
+    "ram": "8GB",
+    "images": [
+      "img/tablets/apple-ipad-pro-11-2021/silver/00.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/01.webp",
+      "img/tablets/apple-ipad-pro-11-2021/silver/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-256gb-rose-gold",
+    "number": 165,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 256GB Rose Gold",
+    "color": "rose gold",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 699,
+    "fullPrice": 749,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-64gb-rose-gold",
+    "number": 166,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 64GB Rose Gold",
+    "color": "rose gold",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 549,
+    "fullPrice": 599,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/rose-gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-256gb-silver",
+    "number": 167,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 699,
+    "fullPrice": 749,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/silver/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-64gb-silver",
+    "number": 168,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 549,
+    "fullPrice": 599,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/silver/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/silver/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-256gb-green",
+    "number": 169,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 256GB Green",
+    "color": "green",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 699,
+    "fullPrice": 749,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/green/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/green/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/green/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-64gb-green",
+    "number": 170,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 64GB Green",
+    "color": "green",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 549,
+    "fullPrice": 599,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/green/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/green/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/green/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-256gb-sky-blue",
+    "number": 171,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 256GB Sky Blue",
+    "color": "sky blue",
+    "capacity": "256GB",
+    "year": 2020,
+    "price": 699,
+    "fullPrice": 749,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-air-4th-gen-64gb-sky-blue",
+    "number": 172,
+    "model": "apple-ipad-air-4th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Air (4th Gen) 64GB Sky Blue",
+    "color": "sky blue",
+    "capacity": "64GB",
+    "year": 2020,
+    "price": 549,
+    "fullPrice": 599,
+    "screen": "10.9” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/00.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/01.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/02.webp",
+      "img/tablets/apple-ipad-air-4th-gen/sky-blue/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-256gb-spacegray",
+    "number": 173,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2021,
+    "price": 599,
+    "fullPrice": 649,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-64gb-spacegray",
+    "number": 174,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2021,
+    "price": 469,
+    "fullPrice": 499,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/spacegray/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-256gb-starlight",
+    "number": 175,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 256GB Starlight",
+    "color": "starlight",
+    "capacity": "256GB",
+    "year": 2021,
+    "price": 599,
+    "fullPrice": 649,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-64gb-starlight",
+    "number": 176,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 64GB Starlight",
+    "color": "starlight",
+    "capacity": "64GB",
+    "year": 2021,
+    "price": 469,
+    "fullPrice": 499,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/starlight/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-256gb-pink",
+    "number": 177,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 256GB Pink",
+    "color": "pink",
+    "capacity": "256GB",
+    "year": 2021,
+    "price": 599,
+    "fullPrice": 649,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/pink/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/pink/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/pink/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-6th-gen-64gb-pink",
+    "number": 178,
+    "model": "apple-ipad-mini-6th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (6th Gen) 64GB Pink",
+    "color": "pink",
+    "capacity": "64GB",
+    "year": 2021,
+    "price": 469,
+    "fullPrice": 499,
+    "screen": "8.3” Liquid Retina",
+    "ram": "4GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-6th-gen/pink/00.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/pink/01.webp",
+      "img/tablets/apple-ipad-mini-6th-gen/pink/02.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-128gb-gold",
+    "number": 179,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 128GB Gold",
+    "color": "gold",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/gold/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-32gb-gold",
+    "number": 180,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 32GB Gold",
+    "color": "gold",
+    "capacity": "32GB",
+    "year": 2020,
+    "price": 299,
+    "fullPrice": 329,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/gold/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/gold/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-128gb-silver",
+    "number": 181,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 128GB Silver",
+    "color": "silver",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/silver/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-32gb-silver",
+    "number": 182,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 32GB Silver",
+    "color": "silver",
+    "capacity": "32GB",
+    "year": 2020,
+    "price": 299,
+    "fullPrice": 329,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/silver/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/silver/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-128gb-spacegray",
+    "number": 183,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 128GB Space Gray",
+    "color": "spacegray",
+    "capacity": "128GB",
+    "year": 2020,
+    "price": 399,
+    "fullPrice": 429,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/spacegray/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-10-2-2020-32gb-spacegray",
+    "number": 184,
+    "model": "apple-ipad-10-2-2020",
+    "category": "tablets",
+    "name": "Apple iPad 10.2 (2020) 32GB Space Gray",
+    "color": "spacegray",
+    "capacity": "32GB",
+    "year": 2020,
+    "price": 299,
+    "fullPrice": 329,
+    "screen": "10.2” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-10-2-2020/spacegray/00.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/01.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/02.webp",
+      "img/tablets/apple-ipad-10-2-2020/spacegray/03.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-256gb-silver",
+    "number": 185,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 256GB Silver",
+    "color": "silver",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/silver/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/silver/01.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-64gb-silver",
+    "number": 186,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 64GB Silver",
+    "color": "silver",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/silver/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/silver/01.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-256gb-spacegray",
+    "number": 187,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 256GB Space Gray",
+    "color": "spacegray",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/spacegray/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/spacegray/01.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-64gb-spacegray",
+    "number": 188,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 64GB Space Gray",
+    "color": "spacegray",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/spacegray/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/spacegray/01.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-256gb-gold",
+    "number": 189,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/gold/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/gold/01.webp"
+    ]
+  },
+  {
+    "id": "apple-ipad-mini-5th-gen-64gb-gold",
+    "number": 190,
+    "model": "apple-ipad-mini-5th-gen",
+    "category": "tablets",
+    "name": "Apple iPad Mini (5th Gen) 64GB Gold",
+    "color": "gold",
+    "capacity": "64GB",
+    "year": 2019,
+    "price": 499,
+    "fullPrice": 549,
+    "screen": "7.9” Retina",
+    "ram": "3GB",
+    "images": [
+      "img/tablets/apple-ipad-mini-5th-gen/gold/00.webp",
+      "img/tablets/apple-ipad-mini-5th-gen/gold/01.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-256gb-gold",
+    "number": 192,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 256GB Gold",
+    "color": "gold",
+    "capacity": "256GB",
+    "year": 2022,
+    "price": 1220,
+    "fullPrice": 1300,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/gold/00.webp",
+      "img/phones/apple-iphone-14-pro/gold/01.webp",
+      "img/phones/apple-iphone-14-pro/gold/02.webp",
+      "img/phones/apple-iphone-14-pro/gold/03.webp",
+      "img/phones/apple-iphone-14-pro/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-512gb-gold",
+    "number": 193,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 512GB Gold",
+    "color": "gold",
+    "capacity": "512GB",
+    "year": 2022,
+    "price": 1530,
+    "fullPrice": 1600,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/gold/00.webp",
+      "img/phones/apple-iphone-14-pro/gold/01.webp",
+      "img/phones/apple-iphone-14-pro/gold/02.webp",
+      "img/phones/apple-iphone-14-pro/gold/03.webp",
+      "img/phones/apple-iphone-14-pro/gold/04.webp"
+    ]
+  },
+  {
+    "id": "apple-iphone-14-pro-1tb-gold",
+    "number": 194,
+    "model": "apple-iphone-14-pro",
+    "category": "phones",
+    "name": "Apple iPhone 14 Pro 1TB Gold",
+    "color": "gold",
+    "capacity": "1TB",
+    "year": 2022,
+    "price": 1520,
+    "fullPrice": 1740,
+    "screen": "6.1” OLED",
+    "ram": "6GB",
+    "images": [
+      "img/phones/apple-iphone-14-pro/gold/00.webp",
+      "img/phones/apple-iphone-14-pro/gold/01.webp",
+      "img/phones/apple-iphone-14-pro/gold/02.webp",
+      "img/phones/apple-iphone-14-pro/gold/03.webp",
+      "img/phones/apple-iphone-14-pro/gold/04.webp"
+    ]
+  }
+]
