@@ -81,7 +81,10 @@ export function Footer() {
       <div className="container footer">
         <Logo />
         <div className="footer-links">
-          <a href="https://github.com/SerhiiKharyponcuk/phone-catalog">Github</a>
+          <div className="footer-resources">
+            <a href="https://github.com/SerhiiKharyponcuk/phone-catalog">Github</a>
+            <a href="./lesson.html" target="_blank" rel="noopener">Learn React</a>
+          </div>
           <a href="https://github.com/SerhiiKharyponcuk">Contacts</a>
           <a href="#/rights">Rights</a>
         </div>

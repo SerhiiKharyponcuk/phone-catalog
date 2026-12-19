@@ -355,6 +355,8 @@ footer { box-shadow: 0 -1px var(--line); }
   justify-content: space-between;
   gap: 12px;
 }
+.footer-resources { display: flex; align-items: center; gap: clamp(12px, 2vw, 36px); }
+.footer-resources a:last-child { color: #cbb5ff; white-space: nowrap; }
 
 .back-to-top {
   display: flex;

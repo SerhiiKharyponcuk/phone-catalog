@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Від кліку до кошика · Nice Gadgets</title>
+    <meta name="description" content="Ілюстрований посібник для початківців у React. Магазин Nice Gadgets, шість вправ із підказками, три плани занять і робочий аркуш." />
+    <link rel="stylesheet" href="./src/guide/guide.css" />
+  </head>
+  <body>
+    <nav class="utility" aria-label="Навігація посібником">
+      <div>
+        <a href="#start">Зміст</a>
+        <a href="./" target="_blank" rel="noopener">Магазин</a>
+        <a href="./lesson.html" target="_blank" rel="noopener">Практикум</a>
+        <a class="pdf" href="./nice-gadgets-guide.pdf" download>PDF ↓</a>
+      </div>
+    </nav>
+    <main>
+      <section id="start" class="page cover">
+        <div class="cover-art">
+          <div class="eyebrow">Nice Gadgets &nbsp; / &nbsp; Практикум React</div>
+          <h1>Від кліку<br />до кошика</h1>
+          <p>Перші кроки в React на прикладі магазину, який можна відкрити й дослідити.</p>
+          <img src="/assets/42695bc3d932079a.png" alt="Фіолетовий iPhone 14 Pro з каталогу Nice Gadgets" />
+        </div>
+        <div class="welcome">
+          <h2>Почни з одного сердечка</h2>
+          <p>Натисни серце на картці телефона. Воно змінить колір, біля значка у шапці з’явиться цифра, а товар потрапить в обране. Як один клік змінює одразу три місця? Простежимо цей шлях і напишемо логіку разом.</p>
+        </div>
+        <nav class="contents" aria-label="Зміст">
+          <a href="#store"><b>02</b>Як користуватися магазином</a>
+          <a href="#practice"><b>03</b>Експеримент у практикумі</a>
+          <a href="#react"><b>04</b>Що робить React</a>
+          <a href="#setup"><b>05</b>Запуск на комп’ютері</a>
+          <a href="#reducer"><b>06</b>Обране та кошик</a>
+          <a href="#provider"><b>07</b>Спільний стан і збереження</a>
+          <a href="#class-one"><b>08</b>Заняття 1. Події</a>
+          <a href="#class-two"><b>09</b>Заняття 2. Кількість</a>
+          <a href="#class-three"><b>10</b>Заняття 3. Context</a>
+          <a href="#worksheet"><b>11</b>Робочий аркуш</a>
+          <a href="#answers"><b>12</b>Відповіді та діагностика</a>
+        </nav>
+        <div class="scan">
+          <img src="./src/guide/practice-qr.png" alt="QR-код сторінки практикуму" />
+          <div><strong>Відкрий практикум на телефоні</strong>
+            <a href="https://serhiikharyponcuk.github.io/phone-catalog/lesson.html" target="_blank" rel="noopener">serhiikharyponcuk.github.io/phone-catalog/lesson.html</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="store" class="page ">
+        <header><span>Знайомство з магазином</span><b>02</b></header>
+        <h2>Як вибрати телефон</h2>
+        <p class="lead">Відкрий <a href="https://serhiikharyponcuk.github.io/phone-catalog/" target="_blank" rel="noopener">Nice Gadgets</a> і спробуй покласти в кошик два однакові телефони. Усі ціни навчальні. Можна пройти весь шлях до підтвердження без оплати.</p>
+        <div class="split">
+          <div>
+            <h3>1. Знайди модель</h3>
+            <p>На головній у <strong>Brand new models</strong> знайди сріблястий iPhone 14 Pro за $999. Для перегляду всіх телефонів вибери <strong>Phones</strong>. На мобільному відкрий меню у правому верхньому куті.</p>
+            <h3>2. Роздивися деталі</h3>
+            <p>Натисни на назву або фото. Вибери золотистий колір і натисни на мініатюру збоку. Тепер повернися до сріблястого варіанта на 128 GB. Кожна комбінація має власну адресу.</p>
+            <h3>3. Збережи й додай</h3>
+            <p>Натисни серце, а потім <strong>Add to cart</strong>. Серце зберігає товар у <strong>Favourites</strong>. Кнопка додає його до <strong>Cart</strong>. Повторне натискання <strong>Added to cart</strong> прибере всю позицію.</p>
+          </div>
+          <figure><img src="./src/guide/selected.png" alt="Срібляста модель за 999 доларів із червоним серцем і кнопкою Added to cart" /><figcaption>Товар в обраному й у кошику.</figcaption></figure>
+        </div>
+        <h3>4. Зміни кількість</h3>
+        <p>Відкрий кошик через значок сумки. На телефоні він унизу меню. Натисни <strong>+</strong> один раз. Побачиш дві одиниці й суму <strong>$1998</strong>. Щоб прибрати останню одиницю, натисни <strong>×</strong> ліворуч від фото.</p>
+        <img class="row-shot" src="./src/guide/cart-row.png" alt="Один рядок кошика, дві одиниці товару, сума 1998 доларів" />
+        <aside><b>Спробуй завершити замовлення</b><p>Натисни <strong>Checkout</strong>. Кнопка <strong>Cancel</strong> залишає товари, а <strong>Finish demo</strong> очищає кошик. Перевір обране. Сріблястий телефон має залишитися там до оновлення вкладки.</p></aside>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="practice" class="page ">
+        <header><span>Експеримент у браузері</span><b>03</b></header>
+        <h2>Чому в кошику три телефони?</h2>
+        <p class="lead">Відкрий <a href="https://serhiikharyponcuk.github.io/phone-catalog/lesson.html" target="_blank" rel="noopener">практикум</a> і вибери <strong>«Зразок»</strong>. Під карткою є блок «Поточний стан». Він показує, які дані зараз бачить React.</p>
+        <div class="split lab">
+          <div>
+            <h3>Два сріблясті телефони</h3>
+            <p>На сріблястому телефоні натисни серце, <strong>Add to cart</strong> і один раз <strong>+</strong>. Знайди в <code>cart</code> число 2. Поруч із назвою товару в <code>favorites</code> кількості немає.</p>
+            <h3>Ще один золотистий</h3>
+            <p>Натисни <strong>«Змінити товар»</strong>. Лічильник біля кнопок покаже 0, а сума лишиться $1998. Чому? Лічильник стосується вибраного кольору, сума охоплює весь кошик.</p>
+            <p>Натисни <strong>Add to cart</strong> один раз. У <code>cart</code> з’явиться другий запис. У <code>favorites</code> досі лише срібляста модель.</p>
+          </div>
+          <figure><img src="./src/guide/example.png" alt="У зразку вибрано золотистий телефон. У кошику дві сріблясті й одна золотиста модель." /><figcaption>Один обраний товар, дві позиції в кошику.</figcaption></figure>
+        </div>
+        <div class="metrics"><div><b>2</b>різні моделі</div><div><b>3</b>одиниці товару</div><div><b>$2997</b>загальна сума</div></div>
+        <h3>Побач той самий кошик на іншому екрані</h3>
+        <p>Натисни <strong>«Відкрити навчальну вітрину»</strong>. Знайди цифру 3 біля сумки. У кошику зменш кількість сріблястих телефонів до одного. Повернися через <strong>«До вправи»</strong>. Яка тепер сума?</p>
+        <aside><b>Де лишаються твої зміни</b><p>Навчальна вітрина й картка практикуму мають спільний стан. Посилання «До магазину» веде в окремий застосунок із власним кошиком. Для цього досліду залишайся в практикумі.</p></aside>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="react" class="page ">
+        <header><span>Як працює застосунок</span><b>04</b></header>
+        <h2>Від кнопки до нового екрана</h2>
+        <p class="lead">Компонент React — це функція, яка описує частину екрана. Наприклад, <code>ProductCard</code> показує телефон, а <code>ProductActions</code> відповідає за дві кнопки в його картці.</p>
+        <h3>Прочитай ці три рядки зліва направо</h3>
+        <pre><code>&lt;button onClick={onFavorite} aria-pressed={favorite}&gt;
+  {favorite ? 'В обраному' : 'Додати в обране'}
+&lt;/button&gt;</code></pre>
+        <p>Це спрощений приклад JSX. У магазині замість напису змінюється іконка. <code>favorite</code> та <code>onFavorite</code> — це <strong>props</strong>, тобто дані, які компонент отримав від батьківського компонента. Перше значення визначає вигляд кнопки, друге містить функцію для кліку.</p>
+        <h3>Що стається після кліку в режимі «Мій код»</h3>
+        <ol class="sequence">
+          <li><div><b>Кнопка викликає обробник.</b> React запускає <code>onFavorite</code>. Під час рендера ми передали функцію без дужок, щоб вона дочекалася кліку.</div></li>
+          <li><div><b>Обробник надсилає дію.</b> Через <code>dispatch</code> він передає об’єкт із типом події <code>favorite/toggle</code> та ідентифікатором товару <code>id</code>.</div></li>
+          <li><div><b>Reducer обчислює наступний стан.</b> Твоя функція <code>shopReducer</code> отримує поточні дані та дію. Після вправи 1 вона поверне новий список обраного разом із кошиком.</div></li>
+          <li><div><b>React оновлює екран.</b> Під час наступного рендера картка знову перевіряє наявність товару в обраному, а шапка вітрини показує довжину списку.</div></li>
+        </ol>
+        <aside><b>Де живе стан?</b><p>Номер слайда потрібен лише банеру, тому його зберігає сам банер у <code>useState</code>. Обране потрібне картці, шапці й сторінці обраного. Їхнє спільне джерело даних має бути вище в дереві компонентів.</p></aside>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="setup" class="page ">
+        <header><span>Робоче місце</span><b>05</b></header>
+        <h2>Як запустити свій код</h2>
+        <p class="lead">В онлайн-версії можна вивчати готовий приклад. Для власних змін відкрий локальну копію проєкту в редакторі коду. Так ти одразу побачиш результат збереження файлу.</p>
+        <h3>Перший запуск</h3>
+        <p>Потрібні Git, Node.js 22 або 24 та редактор, наприклад VS Code. Відкрий термінал у папці, де зберігаєш проєкти. Виконуй по одному рядку.</p>
+        <pre><code>git clone https://github.com/SerhiiKharyponcuk/phone-catalog.git
+cd phone-catalog
+npm ci
+npm run lesson</code></pre>
+        <p>Перші дві команди завантажують і відкривають папку проєкту в терміналі. <code>npm ci</code> встановлює залежності, а <code>npm run lesson</code> запускає практикум. Залиш термінал відкритим.</p>
+        <aside><b>Проєкт уже є на комп’ютері?</b><p>Відкрий у редакторі папку <code>phone-catalog</code>, де лежить <code>package.json</code>. Після встановлення залежностей достатньо запускати <code>npm run lesson</code>. Щоб зупинити сервер, натисни <kbd>Ctrl</kbd> + <kbd>C</kbd> у терміналі.</p></aside>
+        <h3>Перша зміна</h3>
+        <ol class="sequence">
+          <li><div>У редакторі відкрий <code>src/lesson/shopReducer.js</code>. Через пошук знайди <strong>TODO 1</strong>. Це коментар із завданням.</div></li>
+          <li><div>У локальній вкладці з адресою <code>localhost</code> відкрий вправу 1. Прочитай умову, натисни «Підказка» і заміни <code>return state</code> у потрібній гілці.</div></li>
+          <li><div>Збережи файл через <kbd>Ctrl</kbd> + <kbd>S</kbd>. Натисни <strong>«Перевірити код»</strong>. Кнопка перемкне вправу на «Мій код». Тепер випробуй обидва кліки на серці.</div></li>
+        </ol>
+        <p class="closing"><b>Що перевіряє кнопка?</b> У вправах 1–4 вона запускає твою функцію на окремих прикладах. Власні товари в пісочниці залишаються для ручної перевірки.</p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="reducer" class="page ">
+        <header><span>Вправи 1–4 · shopReducer.js</span><b>06</b></header>
+        <h2>Обране та кошик</h2>
+        <p class="lead">Відкрий <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/lesson/shopReducer.js" target="_blank" rel="noopener">src/lesson/shopReducer.js</a>. Функція отримує поточний стан і дію. Поверни новий об’єкт, у якому зміниться лише потрібна частина.</p>
+        <pre><code>const state = {
+  favorites: ['gold'],
+  cart: { gold: 3 }
+}</code></pre>
+        <p>Для зручності скоротимо довгі ідентифікатори до <code>silver</code> і <code>gold</code>. Дужки <code>[]</code> позначають масив, а <code>{}</code> — об’єкт, у якому можна знайти кількість за ключем.</p>
+        <h3>1. Перемкни серце · <code>favorite/toggle</code></h3>
+        <p>Виклич <code>state.favorites.includes(action.id)</code>. Якщо товар уже є, відфільтруй його через <code>filter</code>. Інакше скопіюй масив через <code>...</code> і допиши id. Збери новий стан із попередніх полів і нового масиву.</p>
+        <p class="test"><b>Перевір</b> Додай і відразу прибери <code>silver</code>. Залишиться <code>['gold']</code>, а в кошику досі три золотисті телефони.</p>
+        <h3>2. Установи кількість · <code>cart/set</code></h3>
+        <p>Скопіюй кошик через <code>const cart = { ...state.cart }</code>. Запиши <code>action.quantity</code> у <code>cart[action.id]</code>. Значення 2 означає, що після дії товару має бути дві одиниці.</p>
+        <h3>3. Прибери нуль · <code>cart/set</code></h3>
+        <p>Доповни ту саму гілку. Для нульової або від’ємної кількості видали ключ із копії через <code>delete</code>. Для додатної виконай присвоєння з попереднього кроку.</p>
+        <h3>4. Очисть кошик · <code>cart/clear</code></h3>
+        <p>Збережи поля попереднього стану і заміни <code>cart</code> на порожній об’єкт. Повернення <code>initialState</code> скинуло б також обране.</p>
+        <aside><b>Чому потрібні копії?</b><p>Попередній стан описує екран до кліку. Якщо змінити вкладений об’єкт напряму, то зміниться й цей попередній стан. У вправах тестові об’єкти заморожені, щоб одразу помітити таку помилку.</p></aside>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="provider" class="page ">
+        <header><span>Вправи 5–6 · ShopProvider.jsx</span><b>07</b></header>
+        <h2>Один стан для всіх екранів</h2>
+        <p class="lead">Відкрий <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/lesson/ShopProvider.jsx" target="_blank" rel="noopener">src/lesson/ShopProvider.jsx</a>. У перших чотирьох вправах практикум запускав твій reducer локально. Перенеси керування станом у спільний компонент <code>ShopProvider</code>.</p>
+        <h3>5. З’єднай три частини</h3>
+        <dl class="terms">
+          <div><dt>5а · useReducer</dt><dd>Заміни початкові <code>state</code> і <code>dispatch</code> одним викликом хука. Передай <code>shopReducer</code> і <code>initialState</code>. Отримаєш пару з поточного стану та функції для надсилання дій.</dd></div>
+          <div><dt>5б · Provider</dt><dd>Обгорни <code>children</code> у <code>ShopContext.Provider</code>. У <code>value</code> передай об’єкт із двома полями — <code>state</code> і <code>dispatch</code>.</dd></div>
+          <div><dt>5в · useShop</dt><dd>Поверни з хука значення <code>useContext(ShopContext)</code>. Так практикум отримає дані від найближчого Provider.</dd></div>
+        </dl>
+        <p class="test"><b>Перевір</b> Вибери «Мій код». Додай товар, натисни «Перевірити код» і відкрий навчальну вітрину. Зміни кількість у кошику й повернись «До вправи».</p>
+        <h3>6. Віднови кошик після оновлення</h3>
+        <p><code>localStorage</code> зберігає текст у браузері. Функція <code>readState</code> читає його один раз на старті, а <code>useEffect</code> записує зміни після рендера.</p>
+        <ol class="sequence">
+          <li><div>Прочитай <code>localStorage.getItem(storageKey)</code>. Розбери рядок через <code>JSON.parse</code>. Для порожнього або пошкодженого запису повертай <code>fallback</code>. Помилку розбору перехопи через <code>try/catch</code>.</div></li>
+          <li><div>Передай <code>readState</code> третім аргументом у <code>useReducer</code>. Тоді під час першого рендера React вже матиме збережені дані.</div></li>
+          <li><div>У <code>useEffect</code> виклич <code>localStorage.setItem</code> із тим самим ключем і <code>JSON.stringify(state)</code>. Додай масив залежностей <code>[state]</code>.</div></li>
+        </ol>
+        <p class="closing"><b>Фінальна перевірка.</b> У «Мій код» наповни кошик, натисни F5 у тій самій вкладці, знову вибери «Мій код», вправу 6 і «Перевірити код».</p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="class-one" class="page plan">
+        <header><span>План заняття 1 · 45 хвилин</span><b>08</b></header>
+        <h2>Як серце змінює колір</h2>
+        <p class="lead">Учень простежить шлях від кліку до нового стану й напише перемикач обраного. Наприкінці два кліки поспіль мають повертати початковий список.</p>
+        <p class="prep"><b>До заняття</b> Виконайте запуск зі <a href="#setup">сторінки 5</a>. Відкрийте редактор і практикум поруч. Підготуйте робочий аркуш зі сторінки 11.</p>
+        <table>
+          <thead><tr><th>Хвилини</th><th>Що робимо разом</th><th>Що показує учень</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">0–5</th><td>Покажіть картку зі сріблястим телефоном. Запитайте, де ще з’явиться зміна після кліку на серце.</td><td>До кліку називає дві можливі зміни. Потім перевіряє прогноз.</td></tr>
+            <tr><th scope="row">5–15</th><td>У «Зразку» збережіть телефон, змініть колір і поверніться. Відкрийте навчальну вітрину.</td><td>Знаходить id товару в масиві та пояснює, чому інший колір має окреме серце.</td></tr>
+            <tr><th scope="row">15–25</th><td>Знайдіть <code>ProductActions</code> у <code>ProductCard.jsx</code>. Порівняйте <code>favorite</code> і <code>onFavorite</code>.</td><td>Показує, яке значення керує виглядом, а яка функція реагує на клік.</td></tr>
+            <tr><th scope="row">25–40</th><td>Відкрийте <strong>TODO 1</strong>. Запропонуйте записати на папері два можливі результати й лише потім скласти умову.</td><td>Використовує <code>includes</code>, <code>filter</code> і копію масиву. Запускає перевірку 1.</td></tr>
+            <tr><th scope="row">40–45</th><td>Попросіть додати обидві моделі та прибрати тільки першу.</td><td>Показує один id у списку й пояснює, чому другий залишився.</td></tr>
+          </tbody>
+        </table>
+        <h3>Як допомогти, якщо виникла складність</h3>
+        <p>Якщо після кліку зникли всі товари, випишіть два id. Для кожного окремо спитайте, чи має <code>filter</code> залишити його. Порівняйте відповіді з умовою в коді.</p>
+        <aside><b>Запитання наприкінці</b><p>У списку вже є <code>gold</code>. Що поверне <code>includes('silver')</code> і який масив має з’явитися після кліку на сріблястій моделі?</p></aside>
+        <p class="closing"><b>Самостійно.</b> Виконай завдання А на робочому аркуші. Познач той крок, на якому сердечко знову стає порожнім.</p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="class-two" class="page plan">
+        <header><span>План заняття 2 · 45 хвилин</span><b>09</b></header>
+        <h2>Кількість і сума в кошику</h2>
+        <p class="lead">Учень напише зміну кількості, видалення позиції та очищення кошика. Для перевірки обчислить суму покупки й збереже обране.</p>
+        <p class="prep"><b>До заняття</b> Переконайтеся, що вправа 1 працює. Знайдіть у <code>shopReducer.js</code> гілки <code>cart/set</code> і <code>cart/clear</code>. У парах один учень пише код, інший прогнозує стан. На 20-й хвилині поміняйтеся ролями.</p>
+        <table>
+          <thead><tr><th>Хвилини</th><th>Що робимо разом</th><th>Що показує учень</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">0–5</th><td>Повторіть дослід зі сторінки 3. Закрийте рукою підсумок і попросіть передбачити його.</td><td>Розрізняє дві позиції та три одиниці. Отримує $2997.</td></tr>
+            <tr><th scope="row">5–20</th><td>У <strong>TODO 2</strong> задайте кількість для товару за ключем. Запитайте, що буде після повторного запису 2.</td><td>Двічі задає кількість 2 для однієї моделі. Інша позиція залишається в кошику.</td></tr>
+            <tr><th scope="row">20–30</th><td>У <strong>TODO 3</strong> порівняйте порожній об’єкт і запис із нульовим значенням. Порахуйте ключі.</td><td>Зменшує кількість до нуля в практикумі й показує, який ключ зник.</td></tr>
+            <tr><th scope="row">30–40</th><td>У <strong>TODO 4</strong> очистьте кошик. Знайдіть рядок із <code>reduce</code> у <code>CartPage.jsx</code>.</td><td>Демонструє порожній кошик і активне серце. Пояснює, звідки береться сума.</td></tr>
+            <tr><th scope="row">40–45</th><td>Запустіть перевірки 2, 3 і 4 окремо. Дайте один приклад із новими числами.</td><td>Для трьох телефонів за $999 обчислює суму після видалення однієї одиниці.</td></tr>
+          </tbody>
+        </table>
+        <h3>Як допомогти, якщо виникла складність</h3>
+        <p>Коли друга модель витісняє першу, порівняйте ключі в <code>state.cart</code> та новому об’єкті. Покажіть, у якому місці треба скопіювати попередній кошик перед записом.</p>
+        <aside><b>Запитання наприкінці</b><p>Що залишиться в обраному після <code>cart/clear</code>? Яке поле ми маємо право змінити цією дією?</p></aside>
+        <p class="closing"><b>Самостійно.</b> Виконай завдання Б. Придумай ще одну пару дій, після якої сума повернеться до початкової.</p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="class-three" class="page plan">
+        <header><span>План заняття 3 · 45 хвилин</span><b>10</b></header>
+        <h2>Як зберегти результат</h2>
+        <p class="lead">Учень підключить Context і відновить обране та кошик після оновлення вкладки. Завершальний доказ — однакові дані на картці, у вітрині й після F5.</p>
+        <p class="prep"><b>До заняття</b> Перевірте вправи 1–4. Відкрийте <code>ShopProvider.jsx</code> і практикум на одному порту. Залиште час для повторного запуску перевірки з непорожнім кошиком.</p>
+        <table>
+          <thead><tr><th>Хвилини</th><th>Що робимо разом</th><th>Що показує учень</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">0–5</th><td>Намалюйте <code>ShopProvider</code> над практикумом і вітриною. Запитайте, як передати їм одні дані.</td><td>Називає два значення, потрібні компонентам для читання стану та надсилання дій.</td></tr>
+            <tr><th scope="row">5–20</th><td>Послідовно виконайте <strong>5а, 5б, 5в</strong>. Після підключення Context виберіть «Мій код» і змініть стан.</td><td>Показує, як зміна у вітрині повертається в практикум. Запускає перевірку 5.</td></tr>
+            <tr><th scope="row">20–35</th><td>У <strong>TODO 6</strong> почніть із читання даних. Підключіть початкове значення, потім додайте ефект запису.</td><td>Пояснює, чому дані треба прочитати до першого запису. Вказує залежність ефекту.</td></tr>
+            <tr><th scope="row">35–40</th><td>У «Мій код» збережіть серце й дві одиниці товару. Оновіть вкладку. Знову оберіть «Мій код» і крок 6.</td><td>Порівнює стан до та після F5 і запускає перевірку 6.</td></tr>
+            <tr><th scope="row">40–45</th><td>Запропонуйте пояснити шлях кліку однокласнику без підглядання в код.</td><td>Розрізняє роль reducer, Context і сховища браузера на одному прикладі.</td></tr>
+          </tbody>
+        </table>
+        <h3>Як допомогти, якщо виникла складність</h3>
+        <p>Якщо кошик порожній після F5, перевірте вибраний режим і адресу з портом. Далі порівняйте ключі читання й запису. Переконайтеся, що <code>readState</code> передано третім аргументом у <code>useReducer</code>.</p>
+        <aside><b>Запитання наприкінці</b><p>Що побачить користувач, коли відкриє магазин уперше і запису ще немає? Де визначено цей запасний стан?</p></aside>
+        <p class="closing"><b>Самостійно.</b> Виконай завдання В. Запиши два сценарії перевірки для нового й постійного користувачів.</p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="worksheet" class="page sheet">
+        <header><span>Практика · аркуш учня</span><b>11</b></header>
+        <h2>Передбач результат</h2>
+        <p class="lead">Запиши прогноз, тоді виконай дію. Для коротких записів використовуй <code>silver</code> і <code>gold</code>. Відповіді звір на наступній сторінці.</p>
+        <p class="web-note" role="status">Відповіді зберігаються в цьому браузері. Для друку заповненого аркуша натисни Ctrl + P і вибери сторінку 11.</p>
+        <h3>А. Що залишиться в обраному?</h3>
+        <p>Почни з порожнього списку. Натисни серце на сріблястій моделі, потім на золотистій і знову на сріблястій. Запиши <code>favorites</code> після кожної дії.</p>
+        <div class="fields">
+          <label>1. Silver<input aria-label="Обране після першого кліку" /></label>
+          <label>2. Gold<input aria-label="Обране після другого кліку" /></label>
+          <label>3. Silver<input aria-label="Обране після третього кліку" /></label>
+        </div>
+        <h3>Б. Дві позиції за однаковою ціною</h3>
+        <p>Обидва телефони коштують по $999. Почни з порожнього кошика у практикумі. Кожен рядок продовжує попередній.</p>
+        <table class="worksheet">
+          <thead><tr><th>Дія</th><th>Позиції</th><th>Штуки</th><th>Сума, $</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Додай Silver</th><td>1</td><td>1</td><td>999</td></tr>
+            <tr><th scope="row">Натисни + на Silver</th><td><input aria-label="Позиції після плюса" /></td><td><input aria-label="Штуки після плюса" /></td><td><input aria-label="Сума після плюса" /></td></tr>
+            <tr><th scope="row">Додай Gold</th><td><input aria-label="Позиції з Gold" /></td><td><input aria-label="Штуки з Gold" /></td><td><input aria-label="Сума з Gold" /></td></tr>
+            <tr><th scope="row">Натисни − на Gold</th><td><input aria-label="Позиції після мінуса" /></td><td><input aria-label="Штуки після мінуса" /></td><td><input aria-label="Сума після мінуса" /></td></tr>
+            <tr><th scope="row">Очисть кошик</th><td><input aria-label="Позиції після очищення" /></td><td><input aria-label="Штуки після очищення" /></td><td><input aria-label="Сума після очищення" /></td></tr>
+          </tbody>
+        </table>
+        <h3>В. Що переживе оновлення?</h3>
+        <p>Виконай вправу 6 у режимі «Мій код». Збережи Gold в обраному, додай дві одиниці Silver. Натисни F5 і знову вибери «Мій код».</p>
+        <label>Що містять favorites і cart після оновлення?<input aria-label="Стан після оновлення" /></label>
+        <label>Яка частина коду повернула ці дані з браузера?<input aria-label="Назва функції відновлення" /></label>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+
+      <section id="answers" class="page answers">
+        <header><span>Для самоперевірки</span><b>12</b></header>
+        <h2>Звір свої відповіді</h2>
+        <h3>А. Змінюється тільки вибраний товар</h3>
+        <p>Після першого кліку маємо <code>['silver']</code>, після другого — <code>['silver', 'gold']</code>, після третього — <code>['gold']</code>. На третьому кроці серце сріблястого телефона знову порожнє.</p>
+        <h3>Б. Кількість ключів і сума кількостей</h3>
+        <table class="worksheet">
+          <thead><tr><th>Дія</th><th>Позиції</th><th>Штуки</th><th>Сума, $</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Додай Silver</th><td>1</td><td>1</td><td>999</td></tr>
+            <tr><th scope="row">Натисни + на Silver</th><td>1</td><td>2</td><td>1998</td></tr>
+            <tr><th scope="row">Додай Gold</th><td>2</td><td>3</td><td>2997</td></tr>
+            <tr><th scope="row">Натисни − на Gold</th><td>1</td><td>2</td><td>1998</td></tr>
+            <tr><th scope="row">Очисть кошик</th><td>0</td><td>0</td><td>0</td></tr>
+          </tbody>
+        </table>
+        <h3>В. Стан після F5</h3>
+        <p>У скороченому записі отримаєш <code>favorites: ['gold']</code> і <code>cart: { silver: 2 }</code>. Функція <code>readState</code> читає збережений рядок і повертає об’єкт. Якщо запису ще немає, вона повертає початковий стан.</p>
+        <h3>Якщо бачиш інший результат</h3>
+        <dl class="terms">
+          <div><dt>Код збережено, але змін немає</dt><dd>Перевір, що в адресі є <code>localhost</code>. Обери «Мій код». На GitHub Pages видно останню опубліковану збірку.</dd></div>
+          <div><dt>Кошик став порожнім</dt><dd>Переконайся, що відкрив навчальну вітрину з практикуму. Для другої одиниці натискай плюс. Кнопка <strong>Added to cart</strong> видаляє позицію.</dd></div>
+          <div><dt>Перевірка 6 не проходить</dt><dd>Перед F5 додай товар у режимі «Мій код». Після F5 знову вибери цей режим, крок 6 і перевірку. Порожній стан не підтверджує збереження.</dd></div>
+        </dl>
+        <p class="closing"><a href="https://serhiikharyponcuk.github.io/phone-catalog/lesson.html">Відкрити практикум</a> &nbsp; · &nbsp; <a href="https://github.com/SerhiiKharyponcuk/phone-catalog">Код на GitHub</a> &nbsp; · &nbsp; <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/docs/lesson.md">Підказки до вправ</a></p>
+        <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+    </main>
+    <script type="module" src="./src/guide/worksheet.js"></script>
+  </body>
+</html>

@@ -1,14 +1,22 @@
 # Nice Gadgets
 
-[Відкрити магазин](https://serhiikharyponcuk.github.io/phone-catalog/) · [Практикум React](https://serhiikharyponcuk.github.io/phone-catalog/lesson.html) · [План уроку](docs/lesson.md)
+[Відкрити магазин](https://serhiikharyponcuk.github.io/phone-catalog/) · [Практикум React](https://serhiikharyponcuk.github.io/phone-catalog/lesson.html) · [Посібник](https://serhiikharyponcuk.github.io/phone-catalog/guide.html) · [Завантажити PDF](https://serhiikharyponcuk.github.io/phone-catalog/nice-gadgets-guide.pdf)
 
 Каталог телефонів, планшетів і годинників на **React 19 та Vite**. Переглядай фото, вибирай колір і пам’ять, сортуй моделі й порівнюй ціни. Додай два пристрої до кошика й зміни кількість, щоб побачити, як React оновлює загальну суму.
 
 [![Головна сторінка Nice Gadgets](docs/desktop.png)](https://serhiikharyponcuk.github.io/phone-catalog/)
 
+## З чого почати
+
+Відкрий [«Від кліку до кошика»](https://serhiikharyponcuk.github.io/phone-catalog/guide.html). Перший дослід можна виконати в браузері. Спробуй додати два сріблясті телефони й один золотистий. Чому в кошику два рядки, а біля значка сумки видно цифру 3?
+
+Для групового заняття є [три плани по 45 хвилин](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#class-one), [робочий аркуш](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#worksheet) і [підказки до кожної вправи](docs/lesson.md). Для друку окремого аркуша учня вибери сторінку 11 у PDF.
+
 ## Практикум для уроку
 
-У **Зразку** натисни серце, додай телефон до кошика й простеж за змінами в блоці **Поточний стан**. Перемкнися на **Мій код**, щоб випробувати власну реалізацію. Кожна з шести вправ показує файл, номер `TODO`, підказку й очікуваний результат.
+У **Зразку** виконай розминку з підказками над карткою й простеж за змінами в блоці **Поточний стан**. Перемкнися на **Мій код**, щоб випробувати власну реалізацію локально. Кожна з шести вправ показує файл, номер `TODO`, підказку й очікуваний результат.
+
+Бібліотека `store2` запам’ятовує вибрану вправу, позначки пройдених перевірок і відповіді на робочому аркуші в браузері. Локальний сервер та GitHub Pages зберігають їх окремо. Код вправ редагуй у локальних файлах.
 
 [![Вправа з React про додавання товару в обране](docs/lesson.png)](https://serhiikharyponcuk.github.io/phone-catalog/lesson.html)
 

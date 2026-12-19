@@ -1,6 +1,14 @@
 # Урок React · Від кліку до спільного стану
 
-[Відкрити практикум](https://serhiikharyponcuk.github.io/phone-catalog/lesson.html) · [Запуск локально](../README.md#запуск-на-компютері)
+[Відкрити практикум](https://serhiikharyponcuk.github.io/phone-catalog/lesson.html) · [Запуск локально](../README.md#запуск-на-компютері) · [Посібник для початківців](https://serhiikharyponcuk.github.io/phone-catalog/guide.html)
+
+Для викладача підготовлено три заняття по 45 хвилин. У кожному є хронометраж, запитання та перевірка результату.
+
+1. [Як серце змінює колір](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#class-one) — вправа 1.
+2. [Кількість і сума в кошику](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#class-two) — вправи 2–4.
+3. [Як зберегти результат](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#class-three) — вправи 5–6.
+
+[Робочий аркуш учня](https://serhiikharyponcuk.github.io/phone-catalog/guide.html#worksheet) · [PDF для друку](https://serhiikharyponcuk.github.io/phone-catalog/nice-gadgets-guide.pdf)
 
 **Мета уроку** — зробити один кошик для картки, шапки й сторінки товару. Після оновлення сторінки обране й кількість товарів мають відновлюватися.
 

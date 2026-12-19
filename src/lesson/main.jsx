@@ -1,5 +1,6 @@
 import React, { useReducer, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import store from 'store2';
 import '../fonts.css';
 import '../styles.css';
 import { Storefront, useDemoShop } from '../App';
@@ -20,9 +21,54 @@ function readSaved() {
 
 // Фіксуємо значення, яке було в браузері саме перед першим рендером.
 const savedAtStart = readSaved();
+// Навчальний прогрес зберігаємо окремо від кошика, над яким працює учень.
+const progress = store.namespace('nice-gadgets.study.v1');
+
+function firstStep() {
+  const saved = progress.get('step', 0);
+  return Number.isInteger(saved) && tasks[saved] ? saved : 0;
+}
+
+function Warmup({ example, product }) {
+  const silver = products[0];
+  const gold = products[2];
+  const saved = example.favorites.includes(silver.id);
+  const quantity = example.cart[silver.id] ?? 0;
+  const goldQuantity = example.cart[gold.id] ?? 0;
+  const complete = saved && quantity === 2 && goldQuantity === 1;
+  let prompt = 'Натисни серце на картці Silver. Знайди новий запис у favorites.';
+  if ((!saved || quantity !== 2) && product.id !== silver.id) {
+    prompt = 'Натисни «Змінити товар», щоб повернутися до Silver.';
+  } else if (saved && quantity < 2) {
+    prompt = quantity
+      ? 'Натисни плюс. Перевір, як зміниться сума.'
+      : 'Натисни Add to cart на картці Silver.';
+  } else if (saved && quantity > 2) {
+    prompt = 'Зменш кількість Silver до двох за допомогою мінуса.';
+  } else if (saved && goldQuantity > 1) {
+    prompt = 'Вибери Gold і зменш кількість до одного за допомогою мінуса.';
+  } else if (saved && !complete) {
+    prompt =
+      product.id === gold.id
+        ? 'Додай Gold до кошика й порівняй два записи в cart.'
+        : 'Натисни «Змінити товар» і додай Gold до кошика.';
+  } else if (complete) {
+    prompt = 'Готово! Відкрий навчальну вітрину й порівняй лічильник кошика з кількістю рядків.';
+  }
+  return (
+    <div className="warmup">
+      <strong>Розминка у «Зразку»</strong>
+      <p aria-live="polite">{prompt}</p>
+      <a href="./guide.html#setup" target="_blank" rel="noopener">
+        Як почати писати код ↗
+      </a>
+    </div>
+  );
+}
 
 function Practice() {
-  const [step, setStep] = useState(0);
+  const [step, setStep] = useState(firstStep);
+  const [passed, setPassed] = useState(() => progress.get('passed', {}));
   const [choice, setChoice] = useState(0);
   const [feedback, setFeedback] = useState('');
   const [preview, setPreview] = useState(false);
@@ -58,30 +104,42 @@ function Practice() {
       };
 
   function selectTask(index) {
+    progress.set('step', index);
     setStep(index);
     setFeedback('');
+  }
+
+  function report(success, message) {
+    const updated = { ...passed, [step]: success };
+    progress.set('passed', updated);
+    setPassed(updated);
+    setFeedback(message);
   }
 
   function verify() {
     setDemo(false);
     if (step <= 3) {
       const result = checkReducer(step);
-      if (typeof result === 'string') return setFeedback(result);
-      setFeedback(
+      if (typeof result === 'string') return report(false, result);
+      report(
+        result,
         result
           ? 'Перевірку пройдено. Спробуй дію на картці.'
           : 'Поки що результат інший. Звір стан із прикладом і відкрий підказку.',
       );
     } else if (step === 4) {
-      const changed = practiceState.favorites.length || Object.keys(practiceState.cart).length;
-      setFeedback(
+      const changed =
+        practiceState.favorites.length > 0 || Object.keys(practiceState.cart).length > 0;
+      report(
+        connected && changed,
         connected && changed
           ? 'Context підключено. Тепер перевір вітрину.'
           : 'Підключи Provider і натисни серце або Add to cart.',
       );
     } else {
       const stored = JSON.stringify(readSaved()) === JSON.stringify(practiceState);
-      setFeedback(
+      report(
+        connected && restored && stored,
         connected && restored && stored
           ? 'Стан відновлено після перезавантаження.'
           : 'Зміни кошик, онови вкладку і знову перевір крок 6.',
@@ -107,16 +165,21 @@ function Practice() {
           <img src={asset('imgNiceGadgets')} alt="Nice Gadgets" />
         </a>
         <span>Практикум React</span>
+        <a className="lesson-guide" href="./guide.html" target="_blank" rel="noopener">
+          Посібник ↗
+        </a>
         <a href="./">До магазину ↗</a>
       </header>
       <h1>Глобальний стан магазину</h1>
+      {demo && <Warmup example={example} product={product} />}
       <div className="lesson-layout">
         <div className="lesson-task">
           <nav aria-label="Вправи">
             {tasks.map(({ title }, index) => (
               <button
                 key={title}
-                aria-label={title}
+                aria-label={passed[index] ? title + ' — виконано' : title}
+                className={passed[index] ? 'passed' : undefined}
                 aria-current={index === step ? 'step' : undefined}
                 onClick={() => selectTask(index)}
               >
@@ -154,7 +217,7 @@ function Practice() {
                 Мій код
               </button>
             </div>
-            <button onClick={() => setChoice(choice === 0 ? 2 : 0)}>Змінити товар ⇄</button>
+            <button onClick={() => setChoice(choice === 0 ? 2 : 0)}>Змінити товар</button>
           </div>
           <div className="sample">
             <img src={asset(product.image)} alt="" />
