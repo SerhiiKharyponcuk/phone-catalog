@@ -106,7 +106,7 @@ p + p { margin-top: 12px; }
 .welcome h2 { font-size: 29px; margin-bottom: 10px; }
 .contents {
   display: grid;
-  grid-template-rows: repeat(6, auto);
+  grid-template-rows: repeat(10, auto);
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
   column-gap: 30px;
@@ -275,8 +275,14 @@ td input { margin-top: 0; text-align: center; }
   .contents { font-size: 15.5px; }
   .cover-art h1 { font-size: 57px; }
   .cover-art { padding: 56px 35px; }
-  .contents a { padding-block: 11px; }
-  .welcome { margin-block: 40px 32px; }
+  .contents a { padding-block: 6px; }
+  .welcome { margin-block: 20px; }
+  .cover-art { padding-block: 34px; }
+  .walkthrough pre { padding-block: 12px; margin-block: 11px; }
+  .walkthrough h3 { margin-top: 16px; }
+  .walkthrough aside { margin-top: 16px; padding-block: 12px; }
+  #styles, #route { line-height: 1.36; }
+  #styles pre, #route pre { line-height: 1.25; }
   .plan table { font-size: 15px; line-height: 1.33; }
   .plan th, .plan td { padding: 9px 10px; }
   .plan .prep { margin: 14px 0; }

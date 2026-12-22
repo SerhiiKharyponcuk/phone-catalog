@@ -40,6 +40,14 @@
           <a href="#class-three"><b>10</b>Заняття 3. Context</a>
           <a href="#worksheet"><b>11</b>Робочий аркуш</a>
           <a href="#answers"><b>12</b>Відповіді та діагностика</a>
+          <a href="#entry"><b>13</b>Звідки береться сторінка</a>
+          <a href="#data"><b>14</b>Як дані стають карткою</a>
+          <a href="#heart"><b>15</b>Один клік і три зміни</a>
+          <a href="#amount"><b>16</b>Чому в кошику три телефони</a>
+          <a href="#route"><b>17</b>Як адреса керує каталогом</a>
+          <a href="#gallery"><b>18</b>Фото, колір і пам’ять</a>
+          <a href="#styles"><b>19</b>Як працює адаптивна сітка</a>
+          <a href="#modes"><b>20</b>Як перевірити власну логіку</a>
         </nav>
         <div class="scan">
           <img src="./src/guide/practice-qr.png" alt="QR-код сторінки практикуму" />
@@ -301,6 +309,176 @@ npm run lesson</code></pre>
         </dl>
         <p class="closing"><a href="https://serhiikharyponcuk.github.io/phone-catalog/lesson.html">Відкрити практикум</a> &nbsp; · &nbsp; <a href="https://github.com/SerhiiKharyponcuk/phone-catalog">Код на GitHub</a> &nbsp; · &nbsp; <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/docs/lesson.md">Підказки до вправ</a></p>
         <footer><span>Nice Gadgets &nbsp; / &nbsp; Практикум React</span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="entry" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>13</b></header>
+        <h2>Звідки береться сторінка</h2>
+        <p class="lead">Відкрий головну сторінку. Шапка залишається на місці, коли ти переходиш від каталогу до кошика. Знайдемо в коді ту частину, яка змінюється.</p>
+        <h3>1. Браузер знаходить місце для магазину</h3>
+        <p>В index.html є елемент із назвою root. Модуль src/main.jsx підключає шрифти, стилі й компонент App. Компонент у цьому проєкті — функція, яка описує частину екрана.</p>
+        <pre><code>createRoot(document.getElementById('root')).render(&lt;App /&gt;);</code></pre>
+        <p>Читай зсередини. getElementById знаходить елемент у документі. createRoot дає React керування цим елементом. render просить показати App. Запис &lt;App /&gt; у коді називається JSX. Велика літера вказує React, що йдеться про твій компонент.</p>
+        <h3>2. App готує дані для вітрини</h3>
+        <pre><code>export default function App() {
+  const shop = useDemoShop();
+  return &lt;Storefront {...shop} /&gt;;
+}</code></pre>
+        <p>Функція useDemoShop повертає об’єкт із кошиком, обраним і функціями для їх зміни. Запис {...shop} передає кожне поле як окремий параметр компонента. Ці вхідні параметри в React називаються props.</p>
+        <h3>3. Storefront вибирає вміст</h3>
+        <p>У кінці App.jsx знайди Header, {renderPage()} і Footer. Верх і низ описані один раз. Функція renderPage обирає середину за адресою. Наприклад, для #/cart вона повертає CartPage. Фігурні дужки в JSX дозволяють виконати вираз JavaScript.</p>
+        <aside><b>Знайди першу точку для зміни</b>Щоб змінити підпис у шапці, відкрий Layout.jsx і знайди Header. Щоб показати іншу сторінку за адресою, відкрий App.jsx і знайди renderPage. Натисни назву файла внизу сторінки, щоб переглянути код.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/main.jsx">main.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/App.jsx">App.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/Layout.jsx">Layout.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="data" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>14</b></header>
+        <h2>Як дані стають карткою</h2>
+        <p class="lead">На картці бачимо $999. У кошику потрібно помножити 999 на кількість телефонів. Звідки беруться два представлення однієї ціни?</p>
+        <h3>Від JSON до об’єкта</h3>
+        <p>У src/data/products.json лежить список варіантів товарів. У models.json зібрано описи моделей. У catalog.js функція map проходить по записах і повертає новий масив. Ось скорочена версія перетворення.</p>
+        <pre><code>const products = records.map((item) =&gt; ({
+  ...item,
+  amount: item.price,
+  price: '$' + item.price,
+  image: item.images[0],
+}));</code></pre>
+        <p>Три крапки копіюють поля запису. Наступні рядки додають або замінюють поля. У amount лишається число, у price з’являється рядок зі знаком долара. Індекс 0 означає перше фото. Дужки навколо об’єкта після стрілки дозволяють відразу повернути його.</p>
+        <h3>Від об’єкта до JSX</h3>
+        <pre><code>&lt;strong&gt;{product.price}&lt;/strong&gt;
+{product.oldPrice &amp;&amp; &lt;del&gt;{product.oldPrice}&lt;/del&gt;}</code></pre>
+        <p>ProductCard отримує product через props. Крапка відкриває поле об’єкта. Перший рядок показує поточну ціну. Другий додає перекреслену стару ціну, якщо вона є. catalog.js записує null, коли знижки немає.</p>
+        <h3>Навіщо кожній картці key</h3>
+        <p>Коли saved.map(renderCard) створює картки обраного, React зіставляє їх за key={product.id}. Після видалення першої картки друга зберігає свій ідентифікатор, хоча її позиція змінилася.</p>
+        <aside><b>Спробуй без зміни даних</b>У локальному ProductCard.jsx тимчасово заміни {product.price} на {product.amount}. Знак долара зникне з картки, а сума в кошику залишиться правильною. Поверни початковий запис.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/catalog.js">catalog.js</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/ProductCard.jsx">ProductCard.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="heart" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>15</b></header>
+        <h2>Один клік і три зміни</h2>
+        <p class="lead">Додай один телефон в обране. Чому серце стало заповненим, лічильник зріс і на сторінці Favourites з’явилася картка?</p>
+        <h3>Кнопка отримує функцію</h3>
+        <p>У ProductActions є onClick={onFavorite}. React викличе цю функцію під час кліку. У actionsFor із App.jsx видно, як функція запам’ятовує id саме цієї картки.</p>
+        <pre><code>onFavorite: () =&gt; toggleFavorite(id)</code></pre>
+        <p>Порожні дужки перед стрілкою означають, що функції не потрібні аргументи від кнопки. Якби ти написав onClick={onFavorite()}, виклик відбувся б уже під час побудови інтерфейсу. Це може спричинити нескінченні оновлення.</p>
+        <h3>Що зберігає useState</h3>
+        <pre><code>const [favorites, setFavorites] = useState([]);
+
+setFavorites((previous) =&gt;
+  previous.includes(id)
+    ? previous.filter((item) =&gt; item !== id)
+    : [...previous, id]
+);</code></pre>
+        <p>Перший рядок задає порожній масив для першого показу. favorites дає поточний список. setFavorites приймає функцію, якій React передає попередній список. У проєкті виклик setFavorites розміщений усередині toggleFavorite.</p>
+        <h3>Прочитай умову вголос</h3>
+        <p>Чи є id у списку? Якщо так, filter залишає всі інші id. Якщо ні, три крапки переносять попередні елементи в новий масив, а в кінці додається id. Після оновлення React знову викликає компоненти. Вони читають один список через includes, length і filter.</p>
+        <aside><b>Перевір на папері</b>Почни з [«silver»]. Натисни Gold, потім Silver. Спочатку матимеш обидва id, потім лише Gold. У шапці буде 1. Назви кольорів тут скорочують довгі ідентифікатори.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/App.jsx">App.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/ProductCard.jsx">ProductCard.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="amount" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>16</b></header>
+        <h2>Чому в кошику три телефони</h2>
+        <p class="lead">Уяви замовлення з двох сріблястих і одного золотистого телефона по $999. Кожен колір має власний id. Для читабельності скоротимо їх.</p>
+        <h3>Що змінює кнопка плюс</h3>
+        <p>У CartPage.jsx обробник передає quantity + 1. Якщо було 1, у changeQuantity потрапить 2. Це вже нова кількість. Додавати одиницю вдруге всередині функції не потрібно.</p>
+        <pre><code>const cart = { silver: 2, gold: 1 };
+
+Object.keys(cart)     // ['silver', 'gold']
+Object.values(cart)   // [2, 1]
+Object.entries(cart)  // [['silver', 2], ['gold', 1]]</code></pre>
+        <p>Ключі показують, які варіанти додали. Значення показують кількість. Пари з entries допомагають знайти повний товар за id й передати його разом із кількістю до CartPage.</p>
+        <h3>Як reduce збирає підсумок</h3>
+        <pre><code>const count = Object.values(cart).reduce(
+  (sum, quantity) =&gt; sum + quantity, 0
+);</code></pre>
+        <p>Останній нуль задає початкову суму. Перший крок дає 0 + 2 = 2. Другий дає 2 + 1 = 3. Для вартості CartPage додає добутки ціни й кількості. Отримуємо 999 × 2 + 999 × 1 = 2997 доларів.</p>
+        <h3>Коли рядок зникає</h3>
+        <p>Мінус вимикається на одиниці. Хрестик передає нуль. У changeQuantity спочатку створюється копія кошика, а потім delete next[id] видаляє з неї ключ. Повторний клік Added to cart також прибирає весь рядок. Оформлення тут демонстраційне.</p>
+        <aside><b>Передбач результат</b>Прибери сріблястий варіант хрестиком. Має лишитися один рядок Gold, лічильник 1 і сума $999. Якщо зникли обидва кольори, перевір, чи ти скопіював попередній кошик.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/App.jsx">App.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/CartPage.jsx">CartPage.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="route" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>17</b></header>
+        <h2>Як адреса керує каталогом</h2>
+        <p class="lead">Відкрий Phones, вибери Cheapest, по чотири товари на сторінку й перейди на другу сторінку. Подивися, що з’явилося після знака #.</p>
+        <h3>Адреса містить інструкцію для вітрини</h3>
+        <p>Частина після # називається фрагментом адреси. Браузер сповіщає про його зміну подією hashchange. Хук useRoute слухає цю подію та оновлює hash. Нижче наведено приклад адреси й результату її розбору.</p>
+        <pre><code>#/phones?sort=price&amp;perPage=4&amp;page=2
+
+page  = 'phones'
+query = 'sort=price&amp;perPage=4&amp;page=2'</code></pre>
+        <p>У Storefront змінна page називає розділ. У CatalogPage є своя змінна page з номером сторінки. URLSearchParams читає параметри після знака питання як текст. Number перетворює «4» на число для розрахунків.</p>
+        <h3>Чому бачимо товари з п’ятого по восьмий</h3>
+        <pre><code>const sortedProducts = [...products].sort(sort.compare);
+const start = (page - 1) * perPage;
+const visibleProducts = sortedProducts.slice(
+  start, start + perPage
+);</code></pre>
+        <p>Спочатку Storefront відбирає телефони через filter. Далі sort упорядковує копію за ціною. Для другої сторінки start дорівнює 4. Метод slice(4, 8) бере індекси 4, 5, 6, 7. Перший елемент масиву має індекс 0.</p>
+        <h3>Що відбувається після F5</h3>
+        <p>Сервер повертає головний HTML, а React читає фрагмент адреси знову. Тому сторінка каталогу відновлюється. Обране у звичайній вітрині зберігається в пам’яті та після перезавантаження зникає.</p>
+        <aside><b>Мініперевірка</b>Для третьої сторінки по вісім товарів start дорівнює 16. Якщо товарів достатньо, побачиш позиції 17–24. Зміни номер в адресі та звір результат.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/App.jsx">App.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/CatalogPage.jsx">CatalogPage.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="gallery" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>18</b></header>
+        <h2>Фото, колір і пам’ять</h2>
+        <p class="lead">Вибери другу фотографію, потім інший колір телефона. У першому випадку змінюється локальний стан галереї. У другому відкривається інший варіант товару.</p>
+        <h3>Як React запам’ятовує фото</h3>
+        <p>У ProductPage.jsx знайди setSelected. Перший рядок нижче належить компоненту галереї. Другий показує обробник мініатюри, а третій — як прочитати обрану фотографію.</p>
+        <pre><code>const [selected, setSelected] = useState(0);
+
+onClick={() =&gt; setSelected(index)}
+
+images[selected]</code></pre>
+        <p>Клік на другу мініатюру передає індекс 1. React повторно викликає компонент і повертає 1 як selected. Тепер велике зображення береться з images[1]. Кошик не потребує цієї інформації, тому індекс живе в самій галереї.</p>
+        <h3>Як знаходиться інший колір</h3>
+        <pre><code>const colors = variants.filter(
+  (item) =&gt; item.details.capacity === details.capacity
+);</code></pre>
+        <p>Спочатку variants об’єднує товари однієї моделі за namespaceId. Потім colors залишає варіанти з тією самою пам’яттю. Для вибору пам’яті діє зворотне правило, зберігається колір. Посилання веде на id іншого варіанта.</p>
+        <h3>Чому фото повертається до першого</h3>
+        <p>У App.jsx компонент ProductPage має key={selected.id}. Тут selected позначає знайдений товар. Коли ключ змінюється, React створює компонент заново разом із галереєю, яка починає з індексу 0.</p>
+        <aside><b>Знайди схожий приклад</b>У HomePage.jsx відкрий слайдер. Змінна index визначає видимий слайд. startX зберігає початок руху пальця через useRef. Зміна startX.current сама по собі не запускає оновлення екрана.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/ProductPage.jsx">ProductPage.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/HomePage.jsx">HomePage.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/App.jsx">App.jsx</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="styles" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>19</b></header>
+        <h2>Як працює адаптивна сітка</h2>
+        <p class="lead">Відкрий каталог у Chrome. Натисни F12, потім Ctrl + Shift + M і змінюй ширину вікна. Стеж за кількістю карток в одному рядку.</p>
+        <h3>Куди дивитися у файлах</h3>
+        <p>main.jsx підключає fonts.css і styles.css. Стилі магазину підключено також у App.jsx через shop.css. Щоб дослідити сітку каталогу, знайди клас .catalog-grid у CatalogPage.css. Нижче скорочений приклад двох правил.</p>
+        <pre><code>.catalog-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 767px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}</code></pre>
+        <p>У CSS Grid запис repeat(4, …) створює чотири колонки однакової ширини. 1fr дає кожній одну частку вільного місця. Нуль дозволяє колонці стискатися. У повному файлі є ще правила для трьох і однієї колонок.</p>
+        <h3>Контрольні ширини каталогу</h3>
+        <pre><code>1440 px     900 px     640 px     390 px
+4 колонки   3 колонки  2 колонки  1 колонка</code></pre>
+        <p>На межі 767 px діє правило для двох колонок, а за 768 px уже видно три. Кількість товарів на сторінці задає perPage у JavaScript. CSS визначає, як вони розташовані.</p>
+        <h3>Звідки завантажуються фото</h3>
+        <p>У catalog.js функція asset додає до шляху базову адресу Vite. У vite.config.js вказано відносну базу «./». Завдяки цьому браузер шукає файли всередині папки phone-catalog на GitHub Pages.</p>
+        <aside><b>Як перевірити відступ</b>Вибери картку в Elements і відкрий Computed. Подивись на padding усередині картки та gap у батьківській сітці. Тимчасово зміни gap у DevTools. Перезавантаження скасує цей експеримент.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/CatalogPage.css">CatalogPage.css</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/styles.css">styles.css</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/catalog.js">catalog.js</a></span><a href="#start">До змісту ↑</a></footer>
+      </section>
+      <section id="modes" class="page walkthrough">
+        <header><span>Читаємо код магазину</span><b>20</b></header>
+        <h2>Як перевірити власну логіку</h2>
+        <p class="lead">Відкрий проєкт у редакторі, запусти npm run lesson і вибери «Мій код». Якщо серце спершу не реагує, знайди return state у першому завданні. Цей рядок повертає старі дані без змін.</p>
+        <h3>Кроки 1–4. Від кнопки до нового стану</h3>
+        <p>У режимі «Зразок» працює useDemoShop. У режимі «Мій код» кнопка надсилає дію через dispatch. Для прикладу скоротимо id телефона до silver.</p>
+        <pre><code>dispatch({ type: 'favorite/toggle', id: 'silver' })</code></pre>
+        <p>React викликає shopReducer із поточним станом та об’єктом дії. switch обирає гілку за action.type. У TODO 1 застосуй правило зі сторінки 15 і поверни копію стану з оновленим favorites. Збережи файл, натисни «Перевірити код» і двічі натисни серце.</p>
+        <h3>Крок 5. Як підключити Context</h3>
+        <pre><code>const [state, dispatch] = useReducer(shopReducer, initialState);</code></pre>
+        <p>До підключення Context практикум використовує локальний useReducer. У ShopProvider.jsx заміни дві заглушки наведеним рядком. Передай state і dispatch через value провайдера. У useShop прочитай значення за допомогою useContext. Перевір, що вітрина й панель бачать той самий кошик.</p>
+        <h3>Крок 6. Що має пережити F5</h3>
+        <p>Під час запуску readState читає текст за storageKey. JSON.parse перетворює його на об’єкт. Якщо запис відсутній або пошкоджений, поверни fallback. Передай readState третім аргументом useReducer. Після змін useEffect із залежністю [state] записує стан через JSON.stringify і localStorage.setItem.</p>
+        <aside><b>Фінальна перевірка</b>Залиши один товар в обраному й два в кошику. Онови сторінку та знову вибери «Мій код». Звір обидва числа. Бібліотека store2 окремо зберігає прогрес навчання, тому позначка виконаної вправи ще не доводить, що кошик відновився.</aside>
+        <footer><span><a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/lesson/main.jsx">main.jsx</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/lesson/shopReducer.js">shopReducer.js</a> · <a href="https://github.com/SerhiiKharyponcuk/phone-catalog/blob/main/src/lesson/ShopProvider.jsx">ShopProvider.jsx</a></span><a href="#start">До змісту ↑</a></footer>
       </section>
     </main>
     <script type="module" src="./src/guide/worksheet.js"></script>
