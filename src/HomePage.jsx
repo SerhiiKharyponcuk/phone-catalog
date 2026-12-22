@@ -57,7 +57,7 @@ function Banner() {
             <img src={asset(slide.image)} alt="Now available in our store. iPhone 14 Pro." />
           </picture>
         ) : (
-          <div className="promotion">
+          <div key={slide.name} className="promotion">
             <div>
               <strong>{slide.name}</strong>
               <span>Shop now</span>

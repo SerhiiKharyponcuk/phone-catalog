@@ -1,4 +1,5 @@
 import React from 'react';
+import { useAutoAnimate } from '@formkit/auto-animate/react';
 import { asset } from './catalog';
 import './CatalogPage.css';
 
@@ -29,7 +30,9 @@ export function Breadcrumbs({ label }) {
 }
 
 export function CatalogGrid({ children }) {
-  return <div className="catalog-grid">{children}</div>;
+  // Сталі key карток дозволяють відстежити товар під час сортування.
+  const [gridRef] = useAutoAnimate({ duration: 240 });
+  return <div ref={gridRef} className="catalog-grid">{children}</div>;
 }
 
 function Pagination({ page, pageCount, pageUrl }) {

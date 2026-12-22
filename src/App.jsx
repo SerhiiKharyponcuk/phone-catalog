@@ -7,6 +7,7 @@ import ProductPage from './ProductPage';
 import ProductCard from './ProductCard';
 import CartPage, { EmptyState } from './CartPage';
 import './shop.css';
+import './motion.css';
 
 function useRoute() {
   // Усе після # читає React. Після оновлення сторінки GitHub Pages знову відкриє index.html.

@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import { useAutoAnimate } from '@formkit/auto-animate/react';
 import { asset, productUrl } from './catalog';
 
 export function EmptyState({ children }) {
@@ -30,7 +31,7 @@ function CartItem({ product, quantity, onChange }) {
         >
           <img src={asset('minus')} alt="" />
         </button>
-        <span>{quantity}</span>
+        <span key={quantity}>{quantity}</span>
         <button onClick={() => onChange(quantity + 1)} aria-label="Increase quantity">
           <img src={asset('plus')} alt="" />
         </button>
@@ -42,6 +43,8 @@ function CartItem({ product, quantity, onChange }) {
 
 export default function CartPage({ items, count, onChange, onClear }) {
   const dialog = useRef(null);
+  // Бібліотека відстежує позиції рядків і плавно зсуває їх після видалення.
+  const [listRef] = useAutoAnimate({ duration: 220 });
   // Сума залежить від кількості. Обчислюємо її під час рендера, щоб вона завжди була актуальною.
   const total = items.reduce((sum, item) => sum + item.product.amount * item.quantity, 0);
 
@@ -59,7 +62,7 @@ export default function CartPage({ items, count, onChange, onClear }) {
         <EmptyState>Your cart is empty.</EmptyState>
       ) : (
         <div className="cart-layout">
-          <ul className="cart-list">
+          <ul ref={listRef} className="cart-list">
             {items.map(({ product, quantity }) => (
               <CartItem
                 key={product.id}

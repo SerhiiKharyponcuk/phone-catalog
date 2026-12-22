@@ -56,11 +56,11 @@ export function Header({ page, favoriteCount, itemCount }) {
             <source media="(max-width: 1199px)" srcSet={asset('tabletHeart')} />
             <img src={asset('imgIconsFavouritesHeartLike')} alt="" />
           </picture>
-          {favoriteCount > 0 && <span>{favoriteCount}</span>}
+          {favoriteCount > 0 && <span key={favoriteCount}>{favoriteCount}</span>}
         </a>
         <a href="#/cart" aria-label={'Cart, ' + itemCount} aria-current={current('cart')}>
           <img src={asset('imgGroup17')} alt="" />
-          {itemCount > 0 && <span>{itemCount}</span>}
+          {itemCount > 0 && <span key={itemCount}>{itemCount}</span>}
         </a>
       </div>
       <button

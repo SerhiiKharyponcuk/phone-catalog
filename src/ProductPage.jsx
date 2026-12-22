@@ -51,7 +51,7 @@ function Gallery({ product }) {
           ))}
         </div>
       )}
-      <img className="detail-photo" src={asset(images[selected])} alt={product.name} />
+      <img key={images[selected]} className="detail-photo" src={asset(images[selected])} alt={product.name} />
     </div>
   );
 }
